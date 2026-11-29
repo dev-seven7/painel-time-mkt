@@ -167,14 +167,14 @@ function dec(k){const v=AUD[k];if(!v)return null;try{return JSON.parse(v.t)}catc
 
 function diag(it){
   const d=dec(it.k);
-  if(d&&d.ok){if(d.a==='pausada')return'pausada';if(d.a==='andamento')return'andamento';}
+  if(d&&d.ok){if(d.a==='pausada')return'pausada';if(d.a==='andamento')return it.prazo&&it.prazo<HOJE?'atrasada':'andamento';if(d.a==='prazo')return it.prazo&&it.prazo<HOJE?'atrasada':(['In progress','In review','Attention'].includes(it.st)?'andamento':'futuro');}
   if(it.labels.includes('pausada'))return'pausada';
   if(it.st==='Done')return'inconsistente';
   const r=RES[it.k],quieto=it.ult<='2026-11-29';
   if(r&&quieto&&['aprovar','concluida','passou'].includes(r[1])&&!(d&&d.ok))return r[1];
   if(it.prazo&&it.prazo<HOJE)return'atrasada';
   if(dias(it.ult)>=21)return'parada';
-  if(dias(it.ult)<=7||it.st==='In progress')return'andamento';
+  if(['In progress','In review','Attention'].includes(it.st))return'andamento';
   return it.prazo?'futuro':'semprazo';
 }
 function preparar(){
@@ -216,14 +216,14 @@ function renderGeral(){
   const n=k=>abertas().filter(x=>x.d===k).length;
   let h=`<div class="kpis">
     <div class="kpi"><b>${abertas().length}</b><span>demandas abertas</span></div>
-    <div class="kpi"><b>${ab.filter(x=>x.st==='In progress'||x.d==='andamento').length}</b><span>em andamento</span></div>
+    <div class="kpi"><b>${n('andamento')}</b><span>em andamento</span></div>
     <div class="kpi"><b class="${n('atrasada')?'down':''}">${n('atrasada')}</b><span>prazo vencido</span></div>
     <div class="kpi"><b>${n('aprovar')}</b><span>esperando a Manu</span></div>
     <div class="kpi"><b>${n('parada')}</b><span>paradas 3+ semanas</span></div>
     <div class="kpi"><b class="up">${fech7.length}</b><span>entregues em 7 dias</span></div></div>`;
   h+=`<h2>👥 Quem está com o quê</h2><div class="grid">`+TIME.map(p=>{
-    const L=ab.filter(x=>x.respN.includes(p)),at=L.filter(x=>x.prazo&&x.prazo<HOJE),ent=fech7.filter(x=>x.respN.includes(p));
-    const prox=[...L].sort((a,b)=>(a.prazo||'9')<(b.prazo||'9')?-1:1).slice(0,5);
+    const L=ab.filter(x=>x.respN.includes(p)&&x.d!=='inconsistente'&&x.d!=='pausada'),at=L.filter(x=>x.d==='atrasada'),ent=fech7.filter(x=>x.respN.includes(p));
+    const prox=[...L].sort((a,b)=>(a.d==='atrasada')!==(b.d==='atrasada')?(a.d==='atrasada'?-1:1):(a.prazo||'9')<(b.prazo||'9')?-1:1).slice(0,5);
     return `<div class="box"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${p}</h3>
       <button class="btn" data-verpessoa="${p}">ver tudo</button></div>
       <div class="small mute" style="margin:4px 0 6px">${L.length} abertas · <span class="${at.length?'down':''}">${at.length} atrasadas</span> · <span class="up">${ent.length} entregues em 7 dias</span></div>
@@ -239,7 +239,7 @@ function renderGeral(){
      <div><h2>✅ Entregues nos últimos 7 dias · ${fech7.length}</h2><div class="box">${fech7.sort((a,b)=>a.fechada<b.fechada?1:-1).map(x=>linha(x,` · fechada ${br(x.fechada)}`)).join('')||'<div class="small mute">Nada fechado.</div>'}</div></div></div>`;
   $('#aba-geral').innerHTML=h;
 }
-const vari=v=>v==null||v===0?'':`<em class="${v>0?'up':'down'}">${v>0?'▲':'▼'} ${Math.abs(v)}%</em>`;
+const vari=v=>'';
 
 /* ---------- DEMANDAS ---------- */
 function renderDemandas(){
@@ -257,8 +257,10 @@ function renderDemandas(){
     <input type="search" id="dQ" placeholder="Buscar" value="${esc(F.q)}"></div>`;
   const L=base.filter(x=>(!F.pessoa||pp(x).includes(F.pessoa))&&(!F.marca||x.m===F.marca)&&(!F.status||String(x.st)===F.status)&&(!F.q||x.t.toLowerCase().includes(F.q.toLowerCase())));
   h+=`<div class="small mute">${L.length} demandas${sens?` · ${sens} de reunião, contrato ou RH ficam só na aba Auditoria`:''}</div>`;
-  for(const s of ST_ORD){const G=L.filter(x=>x.st===s).sort((a,b)=>(a.prazo||'9')<(b.prazo||'9')?-1:1);if(!G.length)continue;
-    h+=`<div class="sec">${ST_PT[s]} · ${G.length}</div><div class="box">${G.map(x=>linha(x,x.d==='parada'?' · <span class="down">parada</span>':'')).join('')}</div>`}
+  const viva=x=>x.d!=='pausada'&&x.d!=='inconsistente';
+  for(const s of ST_ORD){const G=L.filter(x=>viva(x)&&x.st===s).sort((a,b)=>(a.prazo||'9')<(b.prazo||'9')?-1:1);if(!G.length)continue;
+    h+=`<div class="sec">${ST_PT[s]} · ${G.length}</div><div class="box">${G.map(x=>linha(x,x.d==='parada'?' · <span class="down">parada</span>':x.d==='atrasada'?' · <span class="down">atrasada</span>':'')).join('')}</div>`}
+  for(const [g,l] of [['pausada','⏸ Pausadas'],['inconsistente','🔁 Done no board, falta fechar a issue']]){const G=L.filter(x=>x.d===g);if(G.length)h+=`<div class="sec">${l} · ${G.length}</div><div class="box">${G.map(x=>linha(x)).join('')}</div>`}
   $('#aba-demandas').innerHTML=h;
   $('#dP').onchange=e=>{F.pessoa=e.target.value;renderDemandas()};$('#dM').onchange=e=>{F.marca=e.target.value;renderDemandas()};
   $('#dS').onchange=e=>{F.status=e.target.value;renderDemandas()};$('#dQ').oninput=e=>{F.q=e.target.value;clearTimeout(window._dq);window._dq=setTimeout(()=>{renderDemandas();$('#dQ').focus();$('#dQ').setSelectionRange(F.q.length,F.q.length)},300)};
@@ -346,7 +348,7 @@ function renderMarcas(){
   if(!t){h+=`<div class="box">${v?.sem_dados?`<b>Sem números do Instagram da ${MARCAS[m][0]}.</b> O Postiz não devolve dados desse perfil: alguém precisa reconectar o Instagram da marca no Postiz. Assim que reconectar, os números aparecem aqui sozinhos.`:'Sem números ainda.'}</div>`}
   else{
     h+=`<h2 style="margin-top:0">📊 Instagram · últimos 30 dias</h2><div class="kpis">${[['alcance','alcance somado'],['views','visualizações'],['seguidores','novos seguidores'],['curtidas','curtidas'],['comentarios','comentários'],['compart','compartilhamentos'],['salvos','salvamentos']].filter(([k])=>t[k]!=null).map(([k,l])=>`<div class="kpi"><b>${fmt(t[k])}</b><span>${l}</span> ${vari(v.varp?.[k])}</div>`).join('')}</div>
-      <div class="small mute" style="margin-top:6px">A variação compara com os 30 dias anteriores. Engajamento sobre alcance: <b>${t.alcance?((t.curtidas+t.comentarios+t.compart+t.salvos)/t.alcance*100).toFixed(1).replace('.',','):'–'}%</b></div>
+      <div class="small mute" style="margin-top:6px">Engajamento (curtidas, comentários, compartilhamentos e salvos) sobre alcance: <b>${t.alcance?((t.curtidas+t.comentarios+t.compart+t.salvos)/t.alcance*100).toFixed(1).replace('.',','):'–'}%</b></div>
       <div class="box" style="margin-top:12px">${grafico(v.diario)}</div>`;
     const P=(v.posts||[]).filter(p=>p.met);
     h+=`<h2>🎬 Últimos posts publicados</h2>${P.length?`<div class="box tblw"><table class="tbl"><tr><th>Post</th><th>Data</th><th>Views</th><th>Alcance</th><th>Curtidas</th><th>Coment.</th><th>Compart.</th><th>Salvos</th></tr>${P.map(p=>`<tr><td>${esc(p.tipo)} · ${esc(p.legenda||'(sem legenda)')}</td><td>${br(p.data.slice(0,10))}</td>${['views','alcance','curtidas','comentarios','compart','salvos'].map(k=>`<td>${p.met[k]==null?'–':p.met[k].toLocaleString('pt-BR')}</td>`).join('')}</tr>`).join('')}</table></div>`:'<div class="box small mute">O Postiz não trouxe posts publicados por ele nos últimos 30 dias pra esta marca.</div>'}`;
