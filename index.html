@@ -143,13 +143,15 @@ details summary{cursor:pointer;font-weight:600}
     <button class="btn" id="btnAtualizar" title="Busca o GitHub agora">↻ Atualizar</button>
   </header>
   <nav class="nav" id="nav">
+    <button data-aba="semana">📌 Semana</button>
     <button data-aba="geral">🏠 Visão geral</button>
     <button data-aba="demandas">🧩 Demandas</button>
     <button data-aba="auditoria">🔍 Auditoria</button>
     <button data-aba="marcas">📈 Marcas</button>
     <button data-aba="designer">🎨 Designer</button>
   </nav>
-  <section id="aba-geral"></section>
+  <section id="aba-semana"></section>
+  <section id="aba-geral" class="hide"></section>
   <section id="aba-demandas" class="hide"></section>
   <section id="aba-auditoria" class="hide"></section>
   <section id="aba-marcas" class="hide"></section>
@@ -180,7 +182,7 @@ const DIAG={
 };
 const ACOES={concluida:'✅ Concluída',andamento:'🔄 Em andamento',pausada:'⏸ Pausada',encerrada:'⛔ Encerrada',prazo:'📅 Novo prazo'};
 const COMDATA={andamento:'Em andamento até',prazo:'Novo prazo'};
-let GH=null,IG=null,AUD={},RES={},TMK={},ITENS=[],ABA='geral',PES={extra:{},notas:{}},DSG=null,DST={};
+let GH=null,IG=null,AUD={},RES={},TMK={},ITENS=[],ABA='geral',PES={extra:{},notas:{}},DSG=null,DST={},SEM=null,SST={};
 let F={pessoa:'',marca:'',status:'',q:''},A={marca:'',diag:'',resp:'',q:'',pend:false},MB='tmk',ARMADO=null;
 let PIN='';try{PIN=localStorage.getItem('audit-pin')||''}catch{}
 const $=s=>document.querySelector(s);
@@ -214,8 +216,8 @@ const publicas=()=>abertas().filter(x=>!x.sens);
 async function carregar(){
   try{
     const nc='?'+Date.now(),js=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
-    const [p,r,pe,dg,ds]=await Promise.all([fetch(W+'/painel').then(r=>r.json()),js('resumos.json'+nc),js('pessoas.json'+nc),js('designer.json'+nc),js(W+'/s/design')]);
-    GH=p.gh;IG=p.ig;AUD=p.audit||{};RES=r||{};if(pe)PES=pe;DSG=dg;DST=ds||{};
+    const [p,r,pe,dg,ds,se,ss]=await Promise.all([fetch(W+'/painel').then(r=>r.json()),js('resumos.json'+nc),js('pessoas.json'+nc),js('designer.json'+nc),js(W+'/s/design'),js('semana.json'+nc),js(W+'/s/semana')]);
+    GH=p.gh;IG=p.ig;AUD=p.audit||{};RES=r||{};if(pe)PES=pe;DSG=dg;DST=ds||{};SEM=se;SST=ss||{};
   }catch{ $('#sub').textContent='Não consegui falar com o servidor agora. Tenta recarregar.';return}
   preparar();
   const g=GH?.gerado?new Date(GH.gerado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'?';
@@ -227,9 +229,9 @@ async function carregar(){
       .then(([d,i,m,c])=>{TMK={d,i,m,c};if(ABA==='marcas')renderMarcas()});
   }
 }
-function render(){({geral:renderGeral,demandas:renderDemandas,auditoria:renderAuditoria,marcas:renderMarcas,designer:renderDesigner})[ABA]()}
+function render(){({geral:renderGeral,demandas:renderDemandas,auditoria:renderAuditoria,marcas:renderMarcas,designer:renderDesigner,semana:renderSemana})[ABA]()}
 function irAba(a,push=true){ABA=a;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.aba===a));
-  ['geral','demandas','auditoria','marcas','designer'].forEach(x=>$('#aba-'+x).classList.toggle('hide',x!==a));if(push)history.replaceState(null,'','#'+a);if(GH)render()}
+  ['semana','geral','demandas','auditoria','marcas','designer'].forEach(x=>$('#aba-'+x).classList.toggle('hide',x!==a));if(push)history.replaceState(null,'','#'+a);if(GH)render()}
 
 /* ---------- linha de tarefa ---------- */
 function linha(x,extra=''){
@@ -422,6 +424,38 @@ function tmkExtra(){
   return h;
 }
 
+/* ---------- SEMANA ---------- */
+const SW={afazer:['A fazer',''],fazendo:['Fazendo','blue'],feito:['Feito','ok']};
+const sst=(id,def)=>{const v=SST[id];return v&&v.t&&SW[v.t]?v.t:(def||'afazer')};
+function stLink(k){const x=ITENS.find(i=>i.k===k);if(!x)return'';const fe=x.estado==='CLOSED';return ` <a class="ref" href="${x.url}" target="_blank" rel="noopener" title="${esc(x.t)}">${x.repo.replace('cs-','')} #${x.n}${fe?' ✓':''}</a>`}
+function renderSemana(){
+  if(!SEM){$('#aba-semana').innerHTML='<div class="empty">Carregando…</div>';return}
+  const it=SEM.hoje.itens.map(i=>({...i,st:sst(i.id,i.status)})),c=k=>it.filter(i=>i.st===k).length;
+  const fim=Date.parse('2026-12-04'),falta=Math.max(0,Math.round((fim-Date.parse(HOJE))/864e5));
+  let h=`<div class="hero" style="background:#195643;color:#F7F3E6"><div><div style="font-size:12.5px;opacity:.8;text-transform:uppercase;letter-spacing:.08em">${esc(SEM.titulo)}</div><h2 style="color:#F7F3E6">${falta?falta+' dias até o prazo de 04/12':'Hoje é o prazo de 04/12'}</h2></div>
+    <div class="hk"><div><b style="color:#E3D5AE">${c('feito')}/${it.length}</b><span>itens de hoje feitos</span></div><div><b style="color:#E3D5AE">${c('fazendo')}</b><span>fazendo</span></div></div></div>
+    <div class="small mute" style="margin-bottom:6px">Clique no status pra mudar (a fazer → fazendo → feito). Fica salvo pra todo mundo.</div>`;
+  h+=`<h2>🗓 ${esc(SEM.hoje.titulo)}</h2><div class="box">${it.map((i,n)=>`<div class="t"><button class="b ${SW[i.st][1]}" style="border:0;cursor:pointer;min-width:84px" data-sw="${i.id}">${SW[i.st][0]}</button>
+    <div style="${i.st==='feito'?'opacity:.55;text-decoration:line-through':''}"><b>${n+1}.</b> ${esc(i.t)}${i.k?stLink(i.k):''}<div class="meta">${esc(i.quem||'')}</div></div></div>`).join('')}</div>`;
+  const pz=SEM.prazo.itens.map(i=>({...i,st:sst(i.id)}));
+  h+=`<div class="grid" style="margin-top:8px"><div><h2>🔒 ${esc(SEM.prazo.titulo)}</h2><div class="box">${pz.map(i=>`<div class="t"><button class="b ${i.st==='feito'?'ok':''}" style="border:0;cursor:pointer;min-width:30px" data-sp2="${i.id}">${i.st==='feito'?'✓':'○'}</button><div style="${i.st==='feito'?'opacity:.55;text-decoration:line-through':''}">${esc(i.t)}</div></div>`).join('')}
+    <div class="small mute" style="margin-top:6px">${pz.filter(i=>i.st==='feito').length} de 5</div></div></div>`;
+  const MV=SEM.metas_views||{};
+  h+=`<div><h2>📈 Metas de views · 30 dias até 07/12</h2><div class="box">${Object.entries(MV).map(([m,alvo])=>{const v=IG?.marcas?.[m]?.tot?.views,pc=v?Math.min(100,v/alvo*100):0;
+    return `<div style="margin:8px 0 12px"><div class="row" style="justify-content:space-between"><b>${MARCAS[m][0]}</b><span class="small">${v?fmt(v):'–'} de ${fmt(alvo)} · <b class="${pc>=100?'up':pc<70?'down':''}">${v?Math.round(pc)+'%':'sem dado'}</b></span></div>
+    <div class="meter" style="height:10px"><span style="left:0;width:${pc}%;background:${MARCAS[m][1]};opacity:.9"></span></div></div>`}).join('')}
+    <div class="small mute">Views acumuladas dos últimos 30 dias no Instagram (Postiz), atualizadas às 7h e às 19h.</div></div></div></div>`;
+  h+=`<h2>🎯 Prioridades da semana</h2><div class="grid">${SEM.frentes.map((f,n)=>`<div class="box"><b>${n+1}. ${esc(f.t)}</b><div class="small mute" style="margin:4px 0">${esc(f.d||'')}</div>
+    ${(f.ks||[]).map(k=>{const x=ITENS.find(i=>i.k===k);return x?`<div class="small">${x.estado==='CLOSED'?'✓':'•'} <a href="${x.url}" target="_blank" rel="noopener">${esc(x.t.replace(/^(OLV|TMK|OGRO|ROB)\s*·\s*/,''))}</a></div>`:''}).join('')}
+    ${f.aba?`<button class="btn" style="margin-top:6px" data-aba="${f.aba}">abrir aba</button>`:''}</div>`).join('')}</div>`;
+  h+=`<h2>📆 A semana por dia</h2><div class="box tblw"><table class="tbl">${SEM.dias.map(d=>`<tr${d.d.startsWith(['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'][new Date(HOJE+'T12:00').getDay()])&&d.d.includes(br(HOJE))?' style="background:var(--soft)"':''}><td style="white-space:nowrap"><b>${esc(d.d)}</b></td><td style="text-align:left"><span class="b">${esc(d.f)}</span><div class="small" style="margin-top:4px">${esc(d.t)}</div></td></tr>`).join('')}</table></div>`;
+  const ate='2026-12-07',vence=abertas().filter(x=>!x.sens&&x.prazo&&x.prazo<=ate&&x.d!=='pausada'&&x.d!=='inconsistente').sort((a,b)=>a.prazo<b.prazo?-1:1);
+  h+=`<h2>🧩 Do GitHub: vence até seg 07/12 · ${vence.length}</h2><div class="grid">${TIME.concat(['sem responsável']).map(p=>{const L=vence.filter(x=>p==='sem responsável'?!x.respN.length:x.respN.includes(p));return L.length?`<div class="box"><h3>${p} · ${L.length}</h3>${L.map(x=>linha(x)).join('')}</div>`:''}).join('')}</div>`;
+  if(SEM.pendentes?.length)h+=`<h2>⏸ Pendentes (depois)</h2><div class="box">${SEM.pendentes.map(p=>`<div class="t"><div><b>${esc(p.t)}</b>${p.k?stLink(p.k):''}<div class="meta">${esc(p.d||'')}</div></div></div>`).join('')}</div>`;
+  $('#aba-semana').innerHTML=h;
+}
+async function salvaSem(id,v){const r=await fetch(W+'/s/semana',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:id,v:1,by:'Manu',t:v})});if(r.ok){SST=await r.json();renderSemana()}else toast('Não salvou')}
+
 /* ---------- DESIGNER ---------- */
 const DS={afazer:['A fazer',''],andamento:['Em andamento','blue'],concluido:['Concluído','ok']};
 function dstatus(f){const v=DST[f.id];return v&&v.t&&DS[v.t]?v.t:f.status}
@@ -445,6 +479,8 @@ function renderDesigner(){
 document.addEventListener('click',async e=>{
   const t=e.target.closest('button');if(!t)return;const ds=t.dataset;
   if(ds.aba){irAba(ds.aba);return}
+  if(ds.sw){const i=SEM.hoje.itens.find(x=>x.id===ds.sw),o=['afazer','fazendo','feito'];salvaSem(i.id,o[(o.indexOf(sst(i.id,i.status))+1)%3]);return}
+  if(ds.sp2){salvaSem(ds.sp2,sst(ds.sp2)==='feito'?'afazer':'feito');return}
   if(ds.ds){const f=DSG.frentes.find(x=>x.id===ds.ds),ord=['afazer','andamento','concluido'],nx=ord[(ord.indexOf(dstatus(f))+1)%3];
     const r=await fetch(W+'/s/design',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:f.id,v:1,by:'Manu',t:nx})});
     if(r.ok){DST=await r.json();renderDesigner();toast('Status: '+DS[nx][0])}else toast('Não salvou');return}
@@ -470,8 +506,8 @@ document.addEventListener('click',async e=>{
 });
 $('#btnAtualizar').onclick=async()=>{toast('Buscando o GitHub…');try{const r=await fetch(W+'/atualizar',{method:'POST'});const j=await r.json();
   if(j.ok)toast('Atualizado');else if(j.erro==='espera')toast('Acabou de atualizar, espera 1 minuto');else toast('O GitHub ainda não liberou a atualização automática');}catch{toast('Sem conexão')}carregar()};
-addEventListener('hashchange',()=>{const a=location.hash.slice(1);if(['geral','demandas','auditoria','marcas','designer'].includes(a)&&a!==ABA)irAba(a,false)});
-irAba(['geral','demandas','auditoria','marcas','designer'].includes(location.hash.slice(1))?location.hash.slice(1):'geral',false);
+addEventListener('hashchange',()=>{const a=location.hash.slice(1);if(['semana','geral','demandas','auditoria','marcas','designer'].includes(a)&&a!==ABA)irAba(a,false)});
+irAba(['semana','geral','demandas','auditoria','marcas','designer'].includes(location.hash.slice(1))?location.hash.slice(1):'semana',false);
 carregar();setInterval(()=>{if(document.visibilityState==='visible'&&!document.activeElement?.matches('input'))carregar()},5*60e3);
 </script>
 </body>

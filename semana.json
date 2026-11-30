@@ -1,0 +1,57 @@
+{
+ "titulo": "Prioridades da semana · 30/11 a 04/12",
+ "hoje": {
+  "titulo": "Segunda 30/11 · presencial · 18 itens",
+  "itens": [
+   {"id": "s01", "t": "Auditoria do GitHub", "quem": "Manu", "status": "fazendo"},
+   {"id": "s02", "t": "Overview das marcas com o time", "quem": "Manu + time"},
+   {"id": "s03", "t": "Onboarding da Duda à tarde: grupo, escopo e contrato", "quem": "Manu, Victor (apoio)"},
+   {"id": "s04", "t": "Post de Natal Øliver's · aquecimento da Rabanada", "quem": "Duda, Luiza", "k": "cs-olivers:264"},
+   {"id": "s05", "t": "Aquecimento do SushiTone (Temakeria)", "quem": "Emeric, Luiza", "k": "cs-temakeria-universitaria:260"},
+   {"id": "s06", "t": "Aquecimento do Ogro Bells", "quem": "Victor, Luiza", "k": "cs-ogro-steaks:41"},
+   {"id": "s07", "t": "Ogro SG · pagamentos e Pix dos influs", "quem": "Manu", "k": "cs-ogro-steaks:14"},
+   {"id": "s08", "t": "Ogro SG · cronograma de quem recebe dia 03 ou 04", "quem": "Victor, Luiza", "k": "cs-ogro-steaks:14"},
+   {"id": "s09", "t": "Ogro SG · gráfica", "quem": "Manu", "k": "cs-ogro-steaks:30"},
+   {"id": "s10", "t": "Ogro SG · fotógrafo", "quem": "Manu"},
+   {"id": "s11", "t": "Ogro SG · confirmar se o Jimmy e o Igor vão na sexta", "quem": "Manu"},
+   {"id": "s12", "t": "Pendências da Luiza: posts de aquecimento de Natal, stories, relatório de pedidos de parceiros, adiantar edições", "quem": "Luiza", "k": "cs-rob-food:134"},
+   {"id": "s13", "t": "Números de novembro com o Victor e a Ghost pro relatório ROB", "quem": "Manu, Victor, Ghost"},
+   {"id": "s14", "t": "Julia: outdoors de Piratininga e peças de Natal (atualizar pra hoje no link dela)", "quem": "Manu, Julia"},
+   {"id": "s15", "t": "Calendário de dezembro da Duda (Øliver's)", "quem": "Duda, Luiza", "k": "cs-olivers:243"},
+   {"id": "s16", "t": "Calendário de dezembro da Ogro", "quem": "Victor, Luiza, Otávio", "k": "cs-ogro-steaks:41"},
+   {"id": "s17", "t": "Calendário de dezembro da Temakeria", "quem": "Luiza, Emeric, Otávio", "k": "cs-temakeria-universitaria:290"},
+   {"id": "s18", "t": "Acompanhar as metas de views", "quem": "Manu + analistas"}
+  ]
+ },
+ "prazo": {
+  "titulo": "Prazo inegociável do Matheus · sex 04/12",
+  "itens": [
+   {"id": "p1", "t": "Entregas revisadas"},
+   {"id": "p2", "t": "Calendários de dezembro concluídos"},
+   {"id": "p3", "t": "Campanhas agendadas nos perfis"},
+   {"id": "p4", "t": "Pendências resolvidas"},
+   {"id": "p5", "t": "Próximos passos definidos"}
+  ]
+ },
+ "frentes": [
+  {"id": "f1", "t": "Natal nas 3 marcas", "d": "Rabanada (Øliver's), SushiTone (Temakeria), Ogro Bells: topo, meio e fundo, lançamento consistente", "ks": ["cs-olivers:265", "cs-olivers:264", "cs-temakeria-universitaria:260", "cs-ogro-steaks:41"]},
+  {"id": "f2", "t": "Onboarding da Duda e do Emeric", "d": "GitHub, Claude, ferramentas, escopo e contrato"},
+  {"id": "f3", "t": "Inauguração da Ogro SG · sex 04/12", "d": "parceiros recebem dia 03, pagamentos, gráfica, captação do evento", "ks": ["cs-ogro-steaks:14", "cs-ogro-steaks:27", "cs-ogro-steaks:30"]},
+  {"id": "f4", "t": "Metas de views até 07/12", "d": "Øliver's 4,75 mi · Temakeria 350 mil · Ogro 275 mil (30 dias)"},
+  {"id": "f5", "t": "Transição da Luiza", "d": "sai em 04/12; perfis agendados até 11/12; manual da conta pros analistas; controles de novembro com a Kiara", "ks": ["cs-rob-food:134"]},
+  {"id": "f6", "t": "Réveillon Araruama", "d": "estratégia e precificação até 01/12, peças de topo, meio e fundo", "ks": ["cs-olivers:160"]},
+  {"id": "f7", "t": "Julia (designer)", "d": "outdoors de Piratininga, Natal, Réveillon, inauguração de Piratininga", "aba": "designer"}
+ ],
+ "dias": [
+  {"d": "Seg 30/11", "f": "Presencial · Gavião Peixoto, 148 · 12h às 19h", "t": "Fechar as abas pendentes das marcas + onboarding da Duda à tarde"},
+  {"d": "Ter 01/12", "f": "Home office", "t": "Foco geral nas demandas · Natal no ar (Rabanada, SushiTone, Ogro Bells)"},
+  {"d": "Qua 02/12", "f": "A confirmar", "t": "O comitê dos franqueados foi adiado pra a partir de 15/01. Dia pra fechar dezembro"},
+  {"d": "Qui 03/12", "f": "Home office", "t": "Fechar dezembro: agendamentos, conteúdos e criativos de tráfego · start do tráfego de Piratininga com a Ghost · criativos do Réveillon · parceiros da Ogro SG recebem"},
+  {"d": "Sex 04/12", "f": "Inauguração Ogro SG", "t": "Manu, Victor, fotógrafo e quem do time quiser ir · fechamento da semana · último dia da Luiza · prazo do Matheus"},
+  {"d": "Seg 07/12", "f": "Matheus volta", "t": "Plano 2027: datas comerciais e janeiro · metas de views fecham"}
+ ],
+ "metas_views": {"olv": 4750000, "tmk": 350000, "ogro": 275000},
+ "pendentes": [
+  {"t": "Fluxo das peças do salão (Øliver's)", "d": "fica pra depois da aprovação final", "k": "cs-olivers:239"}
+ ]
+}
