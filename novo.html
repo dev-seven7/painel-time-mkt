@@ -12,16 +12,16 @@
   --bg:#f6f5f2;--card:#fff;--ink:#1b1b1f;--mute:#6b6b74;--line:#e4e2dc;--soft:#efede8;
   --ok:#1f8a4c;--okbg:#e5f4ea;--warn:#b25e00;--warnbg:#fdf0de;--bad:#c0322b;--badbg:#fbe6e4;
   --blue:#2457c5;--bluebg:#e6edfb;--pur:#6b3fb8;--purbg:#efe8fa;--gray:#5d5d66;--graybg:#ecebe8;
-  --olv:#c8102e;--tmk:#e8590c;--ogro:#3a3a3a;--rob:#0f4c81;--langs:#d4a017;--bar:#2457c5;--bar2:#e8590c;
+  --olv:#111111;--tmk:#F87018;--ogro:#8B1A1A;--rob:#195643;--langs:#d4a017;--bar:#2457c5;--bar2:#e8590c;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#141416;--card:#1d1d21;--ink:#ececef;--mute:#9a9aa3;--line:#2e2e34;--soft:#25252a;
   --okbg:#173323;--ok:#5fcf8b;--warnbg:#3a2a12;--warn:#f0a94a;--badbg:#3b1a18;--bad:#f07a72;
-  --bluebg:#172440;--blue:#82a7f5;--purbg:#291c3f;--pur:#b99af0;--graybg:#2a2a2f;--gray:#b4b4bb;--ogro:#9a9aa3;--bar:#82a7f5;--bar2:#f0a94a}}
+  --bluebg:#172440;--blue:#82a7f5;--purbg:#291c3f;--pur:#b99af0;--graybg:#2a2a2f;--gray:#b4b4bb;--ogro:#d04040;--olv:#e8e8e8;--rob:#4fae8c;--bar:#82a7f5;--bar2:#f0a94a}}
 :root[data-theme="dark"]{
   --bg:#141416;--card:#1d1d21;--ink:#ececef;--mute:#9a9aa3;--line:#2e2e34;--soft:#25252a;
   --okbg:#173323;--ok:#5fcf8b;--warnbg:#3a2a12;--warn:#f0a94a;--badbg:#3b1a18;--bad:#f07a72;
-  --bluebg:#172440;--blue:#82a7f5;--purbg:#291c3f;--pur:#b99af0;--graybg:#2a2a2f;--gray:#b4b4bb;--ogro:#9a9aa3;--bar:#82a7f5;--bar2:#f0a94a}
+  --bluebg:#172440;--blue:#82a7f5;--purbg:#291c3f;--pur:#b99af0;--graybg:#2a2a2f;--gray:#b4b4bb;--ogro:#d04040;--olv:#e8e8e8;--rob:#4fae8c;--bar:#82a7f5;--bar2:#f0a94a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
 a{color:inherit}
@@ -444,6 +444,7 @@ document.addEventListener('click',async e=>{
 });
 $('#btnAtualizar').onclick=async()=>{toast('Buscando o GitHub…');try{const r=await fetch(W+'/atualizar',{method:'POST'});const j=await r.json();
   if(j.ok)toast('Atualizado');else if(j.erro==='espera')toast('Acabou de atualizar, espera 1 minuto');else toast('O GitHub ainda não liberou a atualização automática');}catch{toast('Sem conexão')}carregar()};
+addEventListener('hashchange',()=>{const a=location.hash.slice(1);if(['geral','demandas','auditoria','marcas'].includes(a)&&a!==ABA)irAba(a,false)});
 irAba(['geral','demandas','auditoria','marcas'].includes(location.hash.slice(1))?location.hash.slice(1):'geral',false);
 carregar();setInterval(()=>{if(document.visibilityState==='visible'&&!document.activeElement?.matches('input'))carregar()},5*60e3);
 </script>
