@@ -147,11 +147,13 @@ details summary{cursor:pointer;font-weight:600}
     <button data-aba="demandas">🧩 Demandas</button>
     <button data-aba="auditoria">🔍 Auditoria</button>
     <button data-aba="marcas">📈 Marcas</button>
+    <button data-aba="designer">🎨 Designer</button>
   </nav>
   <section id="aba-geral"></section>
   <section id="aba-demandas" class="hide"></section>
   <section id="aba-auditoria" class="hide"></section>
   <section id="aba-marcas" class="hide"></section>
+  <section id="aba-designer" class="hide"></section>
 </div>
 <div class="toast" id="toast"></div>
 <script>
@@ -178,7 +180,7 @@ const DIAG={
 };
 const ACOES={concluida:'✅ Concluída',andamento:'🔄 Em andamento',pausada:'⏸ Pausada',encerrada:'⛔ Encerrada',prazo:'📅 Novo prazo'};
 const COMDATA={andamento:'Em andamento até',prazo:'Novo prazo'};
-let GH=null,IG=null,AUD={},RES={},TMK={},ITENS=[],ABA='geral';
+let GH=null,IG=null,AUD={},RES={},TMK={},ITENS=[],ABA='geral',PES={extra:{},notas:{}},DSG=null,DST={};
 let F={pessoa:'',marca:'',status:'',q:''},A={marca:'',diag:'',resp:'',q:'',pend:false},MB='tmk',ARMADO=null;
 let PIN='';try{PIN=localStorage.getItem('audit-pin')||''}catch{}
 const $=s=>document.querySelector(s);
@@ -203,7 +205,7 @@ function diag(it){
   return it.prazo?'futuro':'semprazo';
 }
 function preparar(){
-  ITENS=(GH?.itens||[]).map(it=>{const m=marcaDe(it),r=it.resp.map(nome);if(m==='olv'){if(!r.includes('Eduarda'))r.push('Eduarda');if(!r.includes('Manu'))r.push('Manu')}return {...it,m,respN:r,porN:nome(it.por),ultqN:nome(it.ultq)}});
+  ITENS=(GH?.itens||[]).map(it=>{const m=marcaDe(it),r=it.resp.map(nome);for(const p of (PES.extra[it.k]||[]))if(!r.includes(p))r.push(p);return {...it,m,respN:r,porN:nome(it.por),ultqN:nome(it.ultq)}});
   for(const it of ITENS)if(it.estado==='OPEN')it.d=diag(it);
 }
 const abertas=()=>ITENS.filter(x=>x.estado==='OPEN');
@@ -211,8 +213,9 @@ const publicas=()=>abertas().filter(x=>!x.sens);
 
 async function carregar(){
   try{
-    const [p,r]=await Promise.all([fetch(W+'/painel').then(r=>r.json()),fetch('resumos.json?'+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({}))]);
-    GH=p.gh;IG=p.ig;AUD=p.audit||{};RES=r;
+    const nc='?'+Date.now(),js=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
+    const [p,r,pe,dg,ds]=await Promise.all([fetch(W+'/painel').then(r=>r.json()),js('resumos.json'+nc),js('pessoas.json'+nc),js('designer.json'+nc),js(W+'/s/design')]);
+    GH=p.gh;IG=p.ig;AUD=p.audit||{};RES=r||{};if(pe)PES=pe;DSG=dg;DST=ds||{};
   }catch{ $('#sub').textContent='Não consegui falar com o servidor agora. Tenta recarregar.';return}
   preparar();
   const g=GH?.gerado?new Date(GH.gerado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'?';
@@ -224,9 +227,9 @@ async function carregar(){
       .then(([d,i,m,c])=>{TMK={d,i,m,c};if(ABA==='marcas')renderMarcas()});
   }
 }
-function render(){({geral:renderGeral,demandas:renderDemandas,auditoria:renderAuditoria,marcas:renderMarcas})[ABA]()}
+function render(){({geral:renderGeral,demandas:renderDemandas,auditoria:renderAuditoria,marcas:renderMarcas,designer:renderDesigner})[ABA]()}
 function irAba(a,push=true){ABA=a;document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.aba===a));
-  ['geral','demandas','auditoria','marcas'].forEach(x=>$('#aba-'+x).classList.toggle('hide',x!==a));if(push)history.replaceState(null,'','#'+a);if(GH)render()}
+  ['geral','demandas','auditoria','marcas','designer'].forEach(x=>$('#aba-'+x).classList.toggle('hide',x!==a));if(push)history.replaceState(null,'','#'+a);if(GH)render()}
 
 /* ---------- linha de tarefa ---------- */
 function linha(x,extra=''){
@@ -250,8 +253,9 @@ function renderGeral(){
     const L=ab.filter(x=>x.respN.includes(p)&&x.d!=='inconsistente'&&x.d!=='pausada'),at=L.filter(x=>x.d==='atrasada'),ent=fech7.filter(x=>x.respN.includes(p));
     const prox=[...L].sort((a,b)=>(a.d==='atrasada')!==(b.d==='atrasada')?(a.d==='atrasada'?-1:1):(a.prazo||'9')<(b.prazo||'9')?-1:1).slice(0,5);
     const tot=L.length||1,emand=L.filter(x=>x.d==='andamento').length;
-    return `<div class="box pcard"><div class="row" style="justify-content:space-between"><div class="row"><span class="av" style="background:${COR[p]}">${p[0]}</span><div><h3 style="margin:0">${p}</h3><div class="small mute">${L.length} abertas${p==='Eduarda'?' · Øliver\'s com a Manu':''}</div></div></div>
+    return `<div class="box pcard"><div class="row" style="justify-content:space-between"><div class="row"><span class="av" style="background:${COR[p]}">${p[0]}</span><div><h3 style="margin:0">${p}</h3><div class="small mute">${L.length} abertas</div></div></div>
       <button class="btn" data-verpessoa="${p}">ver tudo</button></div>
+      ${PES.notas[p]?`<div class="small" style="margin:8px 0 0;padding:8px 10px;background:var(--soft);border-radius:8px">${esc(PES.notas[p])}</div>`:''}
       <div class="bar3" title="atrasadas · em andamento · resto"><span style="width:${at.length/tot*100}%;background:var(--bad)"></span><span style="width:${emand/tot*100}%;background:var(--blue)"></span></div>
       <div class="small" style="margin-bottom:6px"><span class="${at.length?'down':'mute'}">● ${at.length} atrasadas</span> · <span style="color:var(--blue)">● ${emand} em andamento</span> · <span class="up">✓ ${ent.length} entregues em 7 dias</span></div>
       ${prox.map(x=>linha(x)).join('')||'<div class="small mute">Nada aberto.</div>'}</div>`}).join('')+`</div>`;
@@ -418,10 +422,32 @@ function tmkExtra(){
   return h;
 }
 
+/* ---------- DESIGNER ---------- */
+const DS={afazer:['A fazer',''],andamento:['Em andamento','blue'],concluido:['Concluído','ok']};
+function dstatus(f){const v=DST[f.id];return v&&v.t&&DS[v.t]?v.t:f.status}
+function renderDesigner(){
+  if(!DSG){$('#aba-designer').innerHTML='<div class="empty">Carregando…</div>';return}
+  const F=DSG.frentes.map(f=>({...f,st:dstatus(f)})),c=k=>F.filter(f=>f.st===k).length;
+  let h=`<div class="hero" style="background:var(--ink);color:var(--bg)"><div><div style="font-size:12.5px;opacity:.75;text-transform:uppercase;letter-spacing:.08em">Designer freela</div><h2 style="color:var(--bg)">${esc(DSG.pessoa)}</h2></div>
+    <div class="hk"><div><b>${c('andamento')}</b><span>em andamento</span></div><div><b>${c('afazer')}</b><span>a fazer</span></div><div><b>${c('concluido')}</b><span>concluídas</span></div></div></div>
+    <div class="small mute" style="margin-bottom:12px">Clique no status de uma frente pra mudar (a fazer → em andamento → concluído). Fica salvo pra todo mundo. Briefings, medidas e referências: <a href="${DSG.briefing}" target="_blank" rel="noopener">página de demandas da Julia</a>.</div>`;
+  for(const k of ['andamento','afazer','concluido']){const G=F.filter(f=>f.st===k).sort((a,b)=>(b.urgente?1:0)-(a.urgente?1:0)||(a.prazo<b.prazo?-1:1));if(!G.length)continue;
+    h+=`<div class="sec">${DS[k][0]} · ${G.length}</div>`+G.map(f=>{const late=k!=='concluido'&&f.prazo<HOJE;
+      return `<div class="card m-${f.marca}"><div class="top"><b>${esc(f.titulo)}</b><button class="b ${DS[f.st][1]}" style="border:0;cursor:pointer" data-ds="${f.id}">${DS[f.st][0]} ↻</button></div>
+      <div class="badges">${f.urgente&&k!=='concluido'?'<span class="b bad">🔥 urgente</span>':''}<span class="b">${MARCAS[f.marca][0]}</span><span class="b ${late?'bad':''}">prazo ${br(f.prazo)}</span></div>
+      <div class="small">${esc(f.pecas)}</div></div>`}).join('')}
+  const dem=abertas().filter(x=>/julia|design|designer/i.test(x.t));
+  if(dem.length)h+=`<h2>Cards no GitHub ligados ao design</h2><div class="box">${dem.map(x=>linha(x)).join('')}</div>`;
+  $('#aba-designer').innerHTML=h;
+}
+
 /* ---------- eventos ---------- */
 document.addEventListener('click',async e=>{
   const t=e.target.closest('button');if(!t)return;const ds=t.dataset;
   if(ds.aba){irAba(ds.aba);return}
+  if(ds.ds){const f=DSG.frentes.find(x=>x.id===ds.ds),ord=['afazer','andamento','concluido'],nx=ord[(ord.indexOf(dstatus(f))+1)%3];
+    const r=await fetch(W+'/s/design',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:f.id,v:1,by:'Manu',t:nx})});
+    if(r.ok){DST=await r.json();renderDesigner();toast('Status: '+DS[nx][0])}else toast('Não salvou');return}
   if(ds.verpessoa){F={pessoa:ds.verpessoa,marca:'',status:'',q:''};irAba('demandas');return}
   if(ds.vermarca){MB=ds.vermarca;irAba('marcas');return}
   if(ds.vermarcadem){F={pessoa:'',marca:ds.vermarcadem,status:'',q:''};irAba('demandas');return}
@@ -444,8 +470,8 @@ document.addEventListener('click',async e=>{
 });
 $('#btnAtualizar').onclick=async()=>{toast('Buscando o GitHub…');try{const r=await fetch(W+'/atualizar',{method:'POST'});const j=await r.json();
   if(j.ok)toast('Atualizado');else if(j.erro==='espera')toast('Acabou de atualizar, espera 1 minuto');else toast('O GitHub ainda não liberou a atualização automática');}catch{toast('Sem conexão')}carregar()};
-addEventListener('hashchange',()=>{const a=location.hash.slice(1);if(['geral','demandas','auditoria','marcas'].includes(a)&&a!==ABA)irAba(a,false)});
-irAba(['geral','demandas','auditoria','marcas'].includes(location.hash.slice(1))?location.hash.slice(1):'geral',false);
+addEventListener('hashchange',()=>{const a=location.hash.slice(1);if(['geral','demandas','auditoria','marcas','designer'].includes(a)&&a!==ABA)irAba(a,false)});
+irAba(['geral','demandas','auditoria','marcas','designer'].includes(location.hash.slice(1))?location.hash.slice(1):'geral',false);
 carregar();setInterval(()=>{if(document.visibilityState==='visible'&&!document.activeElement?.matches('input'))carregar()},5*60e3);
 </script>
 </body>

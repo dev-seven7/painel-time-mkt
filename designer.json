@@ -1,0 +1,14 @@
+{
+ "pessoa": "Julia (designer freela)",
+ "briefing": "https://dev-seven7.github.io/demandas-design-fim-de-ano/",
+ "frentes": [
+  {"id": "gatola", "marca": "olv", "titulo": "Filme O Gatola da Cartola · peças da campanha", "pecas": "banners feed e story, carrossel, motion pro LED", "prazo": "2026-11-19", "status": "concluido"},
+  {"id": "ogro-sg", "marca": "ogro", "titulo": "Ogro São Gonçalo · impressos da inauguração", "pecas": "cartão de retrovisor (2 versões), ímã de geladeira 7x5, flyer 10x15", "prazo": "2026-11-23", "status": "concluido"},
+  {"id": "salao", "marca": "olv", "titulo": "Øliver's · salão", "pecas": "uniformes por cargo, broche, roleta de mesa, pulseira à la carte, cardápio de salão (aguarda os valores). Carta de vinhos já entregue", "prazo": "2026-11-27", "status": "andamento"},
+  {"id": "outdoor-pira", "marca": "olv", "titulo": "Øliver's Piratininga · outdoors (2 artes)", "pecas": "outdoor da inauguração da Região Oceânica", "prazo": "2026-12-01", "status": "afazer", "urgente": true},
+  {"id": "natal", "marca": "olv", "titulo": "Øliver's · Natal", "pecas": "Pizza de Rabanada, estáticos de Natal, calendário de dezembro", "prazo": "2026-11-30", "status": "afazer"},
+  {"id": "reveillon", "marca": "olv", "titulo": "Øliver's Araruama · Réveillon (Welcome 2027)", "pecas": "3 estáticos de topo, 7 de meio e fundo, kit da virada (bandeirola + carta com cupom)", "prazo": "2026-12-01", "status": "afazer"},
+  {"id": "pira", "marca": "olv", "titulo": "Øliver's Piratininga · inauguração", "pecas": "20 quadros da loja, estáticos do perfil, giveaway, adesivo, kit impresso de inauguração", "prazo": "2026-12-10", "status": "afazer"},
+  {"id": "expansao", "marca": "rob", "titulo": "Expansão · \"Seja um franqueado\"", "pecas": "panfleto Øliver's + estáticos institucionais das marcas", "prazo": "2026-11-30", "status": "afazer"}
+ ]
+}
