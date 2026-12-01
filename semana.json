@@ -79,6 +79,12 @@
     "k": "cs-ogro-steaks:14"
    },
    {
+    "id": "t20",
+    "t": "Ogro · lista dos influs com o nome do cupom de cada um (ex.: AUGUSTOS10, IAGO10) pra Alline criar · vale pra inauguração SG e pros próximos influs",
+    "quem": "Victor",
+    "k": "cs-ogro-steaks:14"
+   },
+   {
     "id": "t11",
     "t": "Ogro SG · gráfica (cartões com o QR novo)",
     "quem": "Manu",
@@ -202,6 +208,14 @@
    "t": "Julia (designer)",
    "d": "ter 01/12: outdoors e Natal da Øliver's · até o fim da semana: o resto (Região Oceânica até 10/12)",
    "aba": "designer"
+  },
+  {
+   "id": "f8",
+   "t": "Cupom próprio por influ da Ogro",
+   "d": "cada parceiro ganha um cupom com o nome dele (10% ou R$ 10, a definir com a Alline) pra medir o uso e o resultado de cada um",
+   "ks": [
+    "cs-ogro-steaks:14"
+   ]
   }
  ],
  "dias": [
