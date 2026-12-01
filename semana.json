@@ -272,13 +272,18 @@
   "titulo": "📋 Da reunião do ROB 01/12 · o que ficou com o marketing",
   "itens": [
    {
+    "id": "r13",
+    "t": "Qua 02/12 · 14h Reunião de MKT (Manu, Alline, Mathias): dezembro das marcas, o que está fechado e o que ainda está em fechamento · cada analista traz o status da sua marca",
+    "quem": "Manu, Victor, Duda, Emeric"
+   },
+   {
     "id": "r01",
-    "t": "Fechamento de novembro pra rede: comunicado pelo Databite + aviso no grupo de comunicados",
+    "t": "Fechamento de novembro pra rede: comunicado pelo Databite + aviso no grupo de comunicados · até qui 03/12",
     "quem": "Manu"
    },
    {
     "id": "r02",
-    "t": "Calendário de dezembro das marcas pra rede, no mesmo fluxo (semana que vem)",
+    "t": "Calendário de dezembro das marcas pra rede, no mesmo fluxo · ter 08/12",
     "quem": "Manu + analistas"
    },
    {
@@ -288,7 +293,7 @@
    },
    {
     "id": "r04",
-    "t": "Toda segunda: investido de tráfego por unidade e por canal pro João (dashboard)",
+    "t": "Toda segunda (1ª vez seg 07/12): investido de tráfego por unidade e por canal pro João, que adiciona no dashboard",
     "quem": "Manu"
    },
    {
