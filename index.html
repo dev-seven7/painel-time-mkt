@@ -437,6 +437,9 @@ function renderSemana(){
     <div class="small mute" style="margin-bottom:6px">Clique no status pra mudar (a fazer → fazendo → feito). Fica salvo pra todo mundo.</div>`;
   h+=`<h2>🗓 ${esc(SEM.hoje.titulo)}</h2><div class="box">${it.map((i,n)=>`<div class="t"><button class="b ${SW[i.st][1]}" style="border:0;cursor:pointer;min-width:84px" data-sw="${i.id}">${SW[i.st][0]}</button>
     <div style="${i.st==='feito'?'opacity:.55;text-decoration:line-through':''}"><b>${n+1}.</b> ${esc(i.t)}${i.k?stLink(i.k):''}<div class="meta">${esc(i.quem||'')}</div></div></div>`).join('')}</div>`;
+  if(SEM.reuniao){const ri=SEM.reuniao.itens.map(i=>({...i,st:sst(i.id,i.status)}));
+  h+=`<h2>${esc(SEM.reuniao.titulo)}</h2><div class="box">${ri.map((i,n)=>`<div class="t"><button class="b ${SW[i.st][1]}" style="border:0;cursor:pointer;min-width:84px" data-sw="${i.id}">${SW[i.st][0]}</button>
+    <div style="${i.st==='feito'?'opacity:.55;text-decoration:line-through':''}"><b>${n+1}.</b> ${esc(i.t)}${i.k?stLink(i.k):''}<div class="meta">${esc(i.quem||'')}</div></div></div>`).join('')}</div>`;}
   const pz=SEM.prazo.itens.map(i=>({...i,st:sst(i.id)}));
   h+=`<div class="grid" style="margin-top:8px"><div><h2>🔒 ${esc(SEM.prazo.titulo)}</h2><div class="box">${pz.map(i=>`<div class="t"><button class="b ${i.st==='feito'?'ok':''}" style="border:0;cursor:pointer;min-width:30px" data-sp2="${i.id}">${i.st==='feito'?'✓':'○'}</button><div style="${i.st==='feito'?'opacity:.55;text-decoration:line-through':''}">${esc(i.t)}</div></div>`).join('')}
     <div class="small mute" style="margin-top:6px">${pz.filter(i=>i.st==='feito').length} de 5</div></div></div>`;
@@ -479,7 +482,7 @@ function renderDesigner(){
 document.addEventListener('click',async e=>{
   const t=e.target.closest('button');if(!t)return;const ds=t.dataset;
   if(ds.aba){irAba(ds.aba);return}
-  if(ds.sw){const i=SEM.hoje.itens.find(x=>x.id===ds.sw),o=['afazer','fazendo','feito'];salvaSem(i.id,o[(o.indexOf(sst(i.id,i.status))+1)%3]);return}
+  if(ds.sw){const i=SEM.hoje.itens.concat(SEM.reuniao?.itens||[]).find(x=>x.id===ds.sw),o=['afazer','fazendo','feito'];salvaSem(i.id,o[(o.indexOf(sst(i.id,i.status))+1)%3]);return}
   if(ds.sp2){salvaSem(ds.sp2,sst(ds.sp2)==='feito'?'afazer':'feito');return}
   if(ds.ds){const f=DSG.frentes.find(x=>x.id===ds.ds),ord=['afazer','andamento','concluido'],nx=ord[(ord.indexOf(dstatus(f))+1)%3];
     const r=await fetch(W+'/s/design',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:f.id,v:1,by:'Manu',t:nx})});

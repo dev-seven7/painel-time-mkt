@@ -267,5 +267,70 @@
    "d": "fica pra depois da aprovação final",
    "k": "cs-olivers:239"
   }
- ]
+ ],
+ "reuniao": {
+  "titulo": "📋 Da reunião do ROB 01/12 · o que ficou com o marketing",
+  "itens": [
+   {
+    "id": "r01",
+    "t": "Fechamento de novembro pra rede: comunicado pelo Databite + aviso no grupo de comunicados",
+    "quem": "Manu"
+   },
+   {
+    "id": "r02",
+    "t": "Calendário de dezembro das marcas pra rede, no mesmo fluxo (semana que vem)",
+    "quem": "Manu + analistas"
+   },
+   {
+    "id": "r03",
+    "t": "Rotina: fechamento do mês na 1ª semana do mês seguinte · calendário do próximo mês na última semana do mês · janeiro sai entre 20 e 23/12",
+    "quem": "Manu + analistas"
+   },
+   {
+    "id": "r04",
+    "t": "Toda segunda: investido de tráfego por unidade e por canal pro João (dashboard)",
+    "quem": "Manu"
+   },
+   {
+    "id": "r05",
+    "t": "NPS do Google por unidade pra Raquel (nov × out, depois semanal)",
+    "quem": "Manu, Mathias"
+   },
+   {
+    "id": "r06",
+    "t": "Zona Sul (Copacabana e Botafogo): plano 360 com criativos novos, eventos locais e influs de fim de ano e janeiro",
+    "quem": "Manu, Victor, Duda"
+   },
+   {
+    "id": "r07",
+    "t": "Ogro: redes e Meta Ads de dezembro nas unidades que não bateram meta",
+    "quem": "Victor"
+   },
+   {
+    "id": "r08",
+    "t": "Investimento × retorno por unidade (fundo de funil) pra Alline levar aos franqueados",
+    "quem": "Victor, Duda"
+   },
+   {
+    "id": "r09",
+    "t": "Ogro SG sex 04/12: panfletos prontos qua 02/12 e enviados pra SG · panfleto da Ogro nos pedidos da Øliver's e da Temakeria · cobertura com fotógrafo",
+    "quem": "Manu, Victor"
+   },
+   {
+    "id": "r10",
+    "t": "Øliver's Região Oceânica: soft open qui 07/01, inauguração do salão sex 08/01, delivery depois · ajustar teasers",
+    "quem": "Manu, Duda"
+   },
+   {
+    "id": "r11",
+    "t": "Øliver's Sushi: logo chega 03/12, aí racional, embalagem e descritivos dos produtos · lançamento 31/12 no Réveillon Araruama",
+    "quem": "Manu, Emeric"
+   },
+   {
+    "id": "r12",
+    "t": "Réveillon Araruama: comunicação e tráfego levando pras reservas do Tagme (o João configura)",
+    "quem": "Manu, Emeric"
+   }
+  ]
+ }
 }
