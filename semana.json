@@ -37,23 +37,44 @@
     "quem": "Duda, Emeric, Victor"
    },
    {
-    "id": "t07",
-    "t": "Manual de social pra cada analista",
+    "id": "l1",
+    "t": "Luiza · link de encerramento com tudo organizado (passagem de bastão)",
+    "quem": "Luiza",
+    "k": "cs-rob-food:134"
+   },
+   {
+    "id": "l2",
+    "t": "Luiza · influs de Natal que vão receber (Rabanada, SushiTone, Ogro Bells)",
     "quem": "Luiza"
    },
    {
-    "id": "t08",
-    "t": "Controle de parceiros de dezembro, com os pedidos novos",
+    "id": "l3",
+    "t": "Luiza · relatório de novembro das marcas",
     "quem": "Luiza"
    },
    {
-    "id": "t09",
-    "t": "Controle dos influs de Natal (Rabanada, SushiTone, Ogro Bells)",
+    "id": "l4",
+    "t": "Luiza · manual de marca das 3 marcas",
+    "quem": "Luiza"
+   },
+   {
+    "id": "l5",
+    "t": "Luiza · manual de social pros 3 analistas, com um direcionamento por conta",
+    "quem": "Luiza"
+   },
+   {
+    "id": "l6",
+    "t": "Luiza · agendamento dos próximos posts, stories e interação",
+    "quem": "Luiza"
+   },
+   {
+    "id": "l7",
+    "t": "Luiza · controle de parceiros atualizado",
     "quem": "Luiza"
    },
    {
     "id": "t10",
-    "t": "Ogro SG · cronograma de quem recebe em cada dia (a partir de qui 03/12)",
+    "t": "Ogro SG · influs com o cronograma de quem recebe em cada dia (a partir de qui 03/12)",
     "quem": "Luiza, Victor",
     "k": "cs-ogro-steaks:14"
    },
@@ -67,12 +88,6 @@
     "id": "t12",
     "t": "Ogro SG · fotógrafo + confirmar se o Jimmy e o Igor vão na sexta",
     "quem": "Manu"
-   },
-   {
-    "id": "t13",
-    "t": "Pendências da Luiza: plano de entregas, criativos de Copa, Lapa e geral, influs da Black, relatório de social",
-    "quem": "Luiza",
-    "k": "cs-rob-food:134"
    },
    {
     "id": "t14",
@@ -169,7 +184,7 @@
   {
    "id": "f5",
    "t": "Transição da Luiza",
-   "d": "sai em 04/12; perfis agendados até 11/12; manual da conta pros analistas; controles de novembro com a Kiara",
+   "d": "sai em 04/12 · ter 01/12 entrega: link de encerramento, influs de Natal, cronograma Ogro SG, relatório de novembro, manuais de marca e de social por analista, agendamentos e controle de parceiros",
    "ks": [
     "cs-rob-food:134"
    ]
