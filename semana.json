@@ -1,22 +1,117 @@
 {
  "titulo": "Prioridades da semana · 30/11 a 04/12",
  "hoje": {
-  "titulo": "Terça 01/12 · home office · gás total pra fechar dezembro",
+  "titulo": "Quarta 02/12 · home office · Coca 13h + Reunião de MKT 14h",
   "itens": [
    {
-    "id": "t01",
-    "t": "Agente da Duda (GitHub já liberado)",
-    "quem": "Manu, Victor"
+    "id": "w01",
+    "t": "13h · Reunião com a Coca-Cola (Simone): fechar o que der pra levar pra reunião de MKT",
+    "quem": "Manu"
+   },
+   {
+    "id": "w02",
+    "t": "14h · Reunião de MKT (Alline + Mathias): Coca, dezembro por marca, Copacabana, fundo de funil · cada analista traz o status da sua marca",
+    "quem": "Manu, Victor, Duda, Emeric"
+   },
+   {
+    "id": "w03",
+    "t": "Feed da Øliver's programado até dom 06/12: Diário da ØLV (qua 12h05), fornecedores da BF (qua 18h05), Grinch (qui 18h15), 'trincado até o verão' (sex 17h), Reels Presencial (sáb 17h35), carrossel 'Quem é você na mesa' (dom 17h05)",
+    "quem": "Duda"
+   },
+   {
+    "id": "w04",
+    "t": "Copacabana · briefings dos Reels de tráfego (A a F) prontos pro Otávio",
+    "quem": "Duda"
+   },
+   {
+    "id": "w05",
+    "t": "Copacabana · influs da Zona Sul chamados (permuta só stories, feed só pra quem for pago)",
+    "quem": "Luiza"
+   },
+   {
+    "id": "w06",
+    "t": "Copacabana · editar os Reels de tráfego A a E até qui 03/12 (só takes que já existem; F sem cupom)",
+    "quem": "Otávio"
+   },
+   {
+    "id": "w07",
+    "t": "Réveillon Araruama · 5 Reels de topo prontos, com música · aprovação da Manu",
+    "quem": "Duda, Manu"
+   },
+   {
+    "id": "w08",
+    "t": "Øliver's · 2 ideias novas pro feed de dezembro + carrossel Retrospectiva 2026 ('Suas faixas de 2026')",
+    "quem": "Duda"
+   },
+   {
+    "id": "w09",
+    "t": "Pizza de Rabanada · influs chamadas, conversa em andamento pelo WhatsApp",
+    "quem": "Luiza"
+   },
+   {
+    "id": "w10",
+    "t": "Temakeria · 32 stories de 03 a 11/12 refeitos no padrão do manual de marca v2",
+    "quem": "Emeric"
+   },
+   {
+    "id": "w11",
+    "t": "Temakeria · pauta de 9 Reels de 12 a 31/12 (com teste de gancho semanal)",
+    "quem": "Emeric"
+   },
+   {
+    "id": "w12",
+    "t": "Temakeria · ajustes de hoje: SG domingos feed (prazo hoje 18h) e story (horário 11h45 às 23h, CTA) + Mini SushiTone feed e story (frase final)",
+    "quem": "Emeric"
+   },
+   {
+    "id": "w13",
+    "t": "Temakeria · rotina corrigida: agendamento automático desligado, explicação de 29/11 dada, Postiz conferido",
+    "quem": "Emeric"
+   },
+   {
+    "id": "w14",
+    "t": "Temakeria · 3 criativos do almoço de Araruama com os links pro tráfego do franqueado",
+    "quem": "Emeric"
+   },
+   {
+    "id": "w15",
+    "t": "Temakeria · manual de marca v2 + ManyChat da TMK até 07/12",
+    "quem": "Emeric"
+   },
+   {
+    "id": "w16",
+    "t": "Ogro · Reels 'Já deu por 2026' v1 + capa e legenda pra aprovação · carrossel 'Sessão Dupla'",
+    "quem": "Victor"
+   },
+   {
+    "id": "w17",
+    "t": "Pedidos de parceiros que saem qui 03/12 enviados pras lojas hoje (regra: sempre na véspera)",
+    "quem": "Victor, Luiza"
+   },
+   {
+    "id": "w18",
+    "t": "Decisões do encerramento da Luiza respondidas (pedidos D-1, aprovação em dupla, Rabanada aprovada, stories TMK sem preço)",
+    "quem": "Manu"
+   },
+   {
+    "id": "w19",
+    "t": "Feedback nas peças da Temakeria (SG domingos, Mini SushiTone, almoço Araruama, stories)",
+    "quem": "Manu"
+   },
+   {
+    "id": "w20",
+    "t": "Página Dezembro das marcas pronta pra reunião de MKT",
+    "quem": "Manu"
    },
    {
     "id": "t02",
-    "t": "Feed da Øliver's agendado até 12/12 (hoje vai até 02/12)",
+    "t": "Feed da Øliver's agendado até 12/12 (já vai até dom 06/12)",
     "quem": "Duda, Luiza",
     "k": "cs-olivers:243"
    },
    {
     "id": "t03",
-    "t": "Feed da Temakeria agendado até 12/12 (hoje vai até 07/12)",
+    "t": "Feed da Temakeria agendado até 12/12 (já vai até 07/12)",
     "quem": "Emeric, Luiza",
     "k": "cs-temakeria-universitaria:290"
    },
@@ -30,47 +125,6 @@
     "id": "t05",
     "t": "Stories agendados nas 3 marcas, acompanhando os posts",
     "quem": "Luiza + analistas"
-   },
-   {
-    "id": "t06",
-    "t": "Natal no ar: Rabanada, SushiTone e Ogro Bells",
-    "quem": "Duda, Emeric, Victor"
-   },
-   {
-    "id": "l1",
-    "t": "Luiza · link de encerramento com tudo organizado (passagem de bastão)",
-    "quem": "Luiza",
-    "k": "cs-rob-food:134"
-   },
-   {
-    "id": "l2",
-    "t": "Luiza · influs de Natal que vão receber (Rabanada, SushiTone, Ogro Bells)",
-    "quem": "Luiza"
-   },
-   {
-    "id": "l3",
-    "t": "Luiza · relatório de novembro das marcas",
-    "quem": "Luiza"
-   },
-   {
-    "id": "l4",
-    "t": "Luiza · manual de marca das 3 marcas",
-    "quem": "Luiza"
-   },
-   {
-    "id": "l5",
-    "t": "Luiza · manual de social pros 3 analistas, com um direcionamento por conta",
-    "quem": "Luiza"
-   },
-   {
-    "id": "l6",
-    "t": "Luiza · agendamento dos próximos posts, stories e interação",
-    "quem": "Luiza"
-   },
-   {
-    "id": "l7",
-    "t": "Luiza · controle de parceiros atualizado",
-    "quem": "Luiza"
    },
    {
     "id": "l8",
@@ -91,12 +145,6 @@
     "k": "cs-ogro-steaks:14"
    },
    {
-    "id": "t11",
-    "t": "Ogro SG · gráfica (cartões com o QR novo)",
-    "quem": "Manu",
-    "k": "cs-ogro-steaks:30"
-   },
-   {
     "id": "t12",
     "t": "Ogro SG · fotógrafo + confirmar se o Jimmy e o Igor vão na sexta",
     "quem": "Manu"
@@ -105,34 +153,6 @@
     "id": "t14",
     "t": "Julia entrega: 2 outdoors + Natal Øliver's + Réveillon (meio, fundo e correção do topo)",
     "quem": "Manu, Julia"
-   },
-   {
-    "id": "t15",
-    "t": "Calendário de dezembro da Øliver's",
-    "quem": "Duda",
-    "k": "cs-olivers:243"
-   },
-   {
-    "id": "t16",
-    "t": "Calendário de dezembro da Ogro",
-    "quem": "Victor, Otávio",
-    "k": "cs-ogro-steaks:41"
-   },
-   {
-    "id": "t17",
-    "t": "Calendário de dezembro da Temakeria",
-    "quem": "Emeric, Otávio",
-    "k": "cs-temakeria-universitaria:290"
-   },
-   {
-    "id": "t18",
-    "t": "Números de novembro com o Victor e a Ghost pro relatório ROB",
-    "quem": "Manu, Victor, Ghost"
-   },
-   {
-    "id": "t19",
-    "t": "Acompanhar as metas de views",
-    "quem": "Manu + analistas"
    }
   ]
  },
@@ -232,13 +252,13 @@
   },
   {
    "d": "Ter 01/12",
-   "f": "Home office",
-   "t": "Gás total pra fechar dezembro: feed e stories agendados até 12/12 nas 3 marcas · agente da Duda · Natal no ar"
+   "f": "Feito",
+   "t": "Reunião do ROB (parcial de novembro) · agente da Duda · Natal no ar · comunicado de novembro pra rede · Copacabana urgente"
   },
   {
    "d": "Qua 02/12",
-   "f": "Home office",
-   "t": "Seguir fechando dezembro: agendamentos, conteúdos e criativos"
+   "f": "Hoje · home office",
+   "t": "13h Coca-Cola · 14h Reunião de MKT · feed da Øliver's programado até 06/12 · stories da TMK refeitos · plano de Copacabana rodando"
   },
   {
    "d": "Qui 03/12",
