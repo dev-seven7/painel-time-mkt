@@ -1,107 +1,87 @@
 {
  "titulo": "Prioridades da semana · 30/11 a 04/12",
  "hoje": {
-  "titulo": "Quarta 02/12 · home office · Coca 13h + Reunião de MKT 14h",
+  "titulo": "Quinta 03/12 · home office · Ogro SG: material até 15h30 + entregas dos parceiros a partir das 17h",
   "itens": [
    {
-    "id": "w01",
-    "t": "13h · Reunião com a Coca-Cola (Simone): fechar o que der pra levar pra reunião de MKT",
+    "id": "x01",
+    "t": "Ogro SG · buscar ecobags, panfletos e cartões de retrovisor e deixar na loja até 15h30",
     "quem": "Manu"
    },
    {
-    "id": "w02",
-    "t": "14h · Reunião de MKT (Alline + Mathias): Coca, dezembro por marca, Copacabana, fundo de funil · cada analista traz o status da sua marca",
-    "quem": "Manu, Victor, Duda, Emeric"
+    "id": "x02",
+    "t": "Ogro SG · pedidos dos 5 parceiros de hoje no modelo, entregas das 18h às 20h30 (De SG pro Mundo às 17h já enviado)",
+    "quem": "Luiza, Victor"
    },
    {
-    "id": "w03",
-    "t": "Feed da Øliver's programado até dom 06/12: Diário da ØLV (qua 12h05), fornecedores da BF (qua 18h05), Grinch (qui 18h15), 'trincado até o verão' (sex 17h), Reels Presencial (sáb 17h35), carrossel 'Quem é você na mesa' (dom 17h05)",
-    "quem": "Duda"
-   },
-   {
-    "id": "w04",
-    "t": "Copacabana · briefings dos Reels de tráfego (A a F) prontos pro Otávio",
-    "quem": "Duda"
-   },
-   {
-    "id": "w05",
-    "t": "Copacabana · influs da Zona Sul chamados (permuta só stories, feed só pra quem for pago)",
-    "quem": "Luiza"
-   },
-   {
-    "id": "w06",
-    "t": "Copacabana · editar os Reels de tráfego A a E até qui 03/12 (só takes que já existem; F sem cupom)",
-    "quem": "Otávio"
-   },
-   {
-    "id": "w07",
-    "t": "Réveillon Araruama · 5 Reels de topo prontos, com música · aprovação da Manu",
-    "quem": "Duda, Manu"
-   },
-   {
-    "id": "w08",
-    "t": "Øliver's · 2 ideias novas pro feed de dezembro + carrossel Retrospectiva 2026 ('Suas faixas de 2026')",
-    "quem": "Duda"
-   },
-   {
-    "id": "w09",
-    "t": "Pizza de Rabanada · influs chamadas, conversa em andamento pelo WhatsApp",
-    "quem": "Luiza"
-   },
-   {
-    "id": "w10",
-    "t": "Temakeria · 32 stories de 03 a 11/12 refeitos no padrão do manual de marca v2",
-    "quem": "Emeric"
-   },
-   {
-    "id": "w11",
-    "t": "Temakeria · pauta de 9 Reels de 12 a 31/12 (com teste de gancho semanal)",
-    "quem": "Emeric"
-   },
-   {
-    "id": "w12",
-    "t": "Temakeria · ajustes de hoje: SG domingos feed (prazo hoje 18h) e story (horário 11h45 às 23h, CTA) + Mini SushiTone feed e story (frase final)",
-    "quem": "Emeric"
-   },
-   {
-    "id": "w13",
-    "t": "Temakeria · rotina corrigida: agendamento automático desligado, explicação de 29/11 dada, Postiz conferido",
-    "quem": "Emeric"
-   },
-   {
-    "id": "w14",
-    "t": "Temakeria · 3 criativos do almoço de Araruama com os links pro tráfego do franqueado",
-    "quem": "Emeric"
-   },
-   {
-    "id": "w15",
-    "t": "Temakeria · manual de marca v2 + ManyChat da TMK até 07/12",
-    "quem": "Emeric"
-   },
-   {
-    "id": "w16",
-    "t": "Ogro · Reels 'Já deu por 2026' v1 + capa e legenda pra aprovação · carrossel 'Sessão Dupla'",
-    "quem": "Victor"
-   },
-   {
-    "id": "w17",
-    "t": "Pedidos de parceiros que saem qui 03/12 enviados pras lojas hoje (regra: sempre na véspera)",
+    "id": "x03",
+    "t": "Ogro SG · confirmar quem recebe na sexta e no sábado + completar o mínimo de 10 parceiros",
     "quem": "Victor, Luiza"
    },
    {
-    "id": "w18",
-    "t": "Decisões do encerramento da Luiza respondidas (pedidos D-1, aprovação em dupla, Rabanada aprovada, stories TMK sem preço)",
+    "id": "x04",
+    "t": "Ogro SG · alerta resumido da inauguração no grupo da Ogro (comunicado já aberto no Databite)",
+    "quem": "Victor"
+   },
+   {
+    "id": "x05",
+    "t": "Ogro · revisar as fotos do cardápio (fundo do Chicken by Ogro), entre sex 04 e seg 07/12",
+    "quem": "Victor"
+   },
+   {
+    "id": "x06",
+    "t": "Réveillon Araruama · vídeo \"reservas abertas\" (sai qui ou sex, quando a LP e o valor fecharem)",
+    "quem": "Duda, Otávio"
+   },
+   {
+    "id": "x07",
+    "t": "Réveillon Araruama · valor com a Clarissa, LP com o Matheus e página pra agência do Erick",
     "quem": "Manu"
    },
    {
-    "id": "w19",
-    "t": "Feedback nas peças da Temakeria (SG domingos, Mini SushiTone, almoço Araruama, stories)",
+    "id": "x08",
+    "t": "Lapa · criativos de tráfego: 2 de topo, 2 de meio e 2 de fundo até sex 04/12",
+    "quem": "Duda, Otávio"
+   },
+   {
+    "id": "x09",
+    "t": "Copacabana · Reels de tráfego A a E (prazo hoje)",
+    "quem": "Otávio"
+   },
+   {
+    "id": "x10",
+    "t": "Nite Dicas na Øliver's Niterói · visita hoje",
     "quem": "Manu"
    },
    {
-    "id": "w20",
-    "t": "Página Dezembro das marcas pronta pra reunião de MKT",
+    "id": "x11",
+    "t": "Gatola · comprovação da campanha pro Espaço Z",
     "quem": "Manu"
+   },
+   {
+    "id": "x12",
+    "t": "Retrospectiva Øliver's 2026 · tela \"2026 em números\" + aprovação",
+    "quem": "Duda"
+   },
+   {
+    "id": "x13",
+    "t": "Christmas Ticket (Øliver's + Coca) · prazo hoje",
+    "quem": "Julia"
+   },
+   {
+    "id": "x14",
+    "t": "Campanha-guia de dezembro (nome + arco narrativo) até sex 04/12",
+    "quem": "Duda, Victor, Emeric"
+   },
+   {
+    "id": "x15",
+    "t": "Temakeria · ManyChat até 07/12 + ajustes dos stories",
+    "quem": "Emeric"
+   },
+   {
+    "id": "x16",
+    "t": "Influs · Pizza de Rabanada, Ogro Bells e continuidade da Copacabana",
+    "quem": "Luiza"
    },
    {
     "id": "t02",
@@ -127,18 +107,6 @@
     "quem": "Luiza + analistas"
    },
    {
-    "id": "l8",
-    "t": "Luiza · reaquecer o teaser do Réveillon nos stories (comenta QUERO) · meta 100 leads, reforço dia sim, dia não",
-    "quem": "Luiza",
-    "k": "cs-olivers:160"
-   },
-   {
-    "id": "t10",
-    "t": "Ogro SG · influs com o cronograma de quem recebe em cada dia (a partir de qui 03/12)",
-    "quem": "Luiza, Victor",
-    "k": "cs-ogro-steaks:14"
-   },
-   {
     "id": "t20",
     "t": "Ogro · lista dos influs com o nome do cupom de cada um (ex.: AUGUSTOS10, IAGO10, SGPROMUNDO10) pra Alline criar · vale pra inauguração SG e pros próximos influs",
     "quem": "Victor",
@@ -148,11 +116,6 @@
     "id": "t12",
     "t": "Ogro SG · fotógrafo + confirmar se o Jimmy e o Igor vão na sexta",
     "quem": "Manu"
-   },
-   {
-    "id": "t14",
-    "t": "Julia entrega: 2 outdoors + Natal Øliver's + Réveillon (meio, fundo e correção do topo)",
-    "quem": "Manu, Julia"
    }
   ]
  },
@@ -257,12 +220,12 @@
   },
   {
    "d": "Qua 02/12",
-   "f": "Reunião de marketing",
+   "f": "Feito · reunião de marketing",
    "t": "Manu, Mathias e Alline: tráfego e fundo de funil, Natal com a Coca só no delivery (no ar seg 07/12), campanha do mês com nome por marca e calendário unificado no Data (ata no cs-rob-food #135)"
   },
   {
    "d": "Qui 03/12",
-   "f": "Home office",
+   "f": "Hoje · home office",
    "t": "Fechar dezembro: agendamentos, conteúdos e criativos de tráfego · start do tráfego de Piratininga com a Ghost · criativos do Réveillon · parceiros da Ogro SG recebem"
   },
   {
