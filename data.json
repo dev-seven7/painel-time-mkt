@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-30 22:11",
- "hoje": "2026-11-30",
+ "gerado_em": "2026-12-02 13:05",
+ "hoje": "2026-12-02",
  "pessoas": [
   "Manu",
   "Gabi",
@@ -30,7 +30,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 17,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -56,7 +56,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 16,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -81,7 +81,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 8,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -107,7 +107,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 11,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -131,7 +131,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 12,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -155,7 +155,7 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "externo",
    "comentarios": 8,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": null,
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -181,7 +181,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 37,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -205,7 +205,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -231,7 +231,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 6,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -256,7 +256,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 31,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -279,9 +279,9 @@
    ],
    "sub": false,
    "ultimo_comentario": "2026-12-01",
-   "ultimo_autor": "Manu",
-   "comentarios": 4,
-   "dias_parada": -1,
+   "ultimo_autor": "Victor",
+   "comentarios": 7,
+   "dias_parada": 1,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -305,7 +305,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -331,7 +331,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 29,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -355,7 +355,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 8,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -379,7 +379,7 @@
    "ultimo_comentario": "2026-10-07",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 54,
+   "dias_parada": 56,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -403,7 +403,7 @@
    "ultimo_comentario": "2026-11-23",
    "ultimo_autor": "Manu",
    "comentarios": 7,
-   "dias_parada": 7,
+   "dias_parada": 9,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -428,7 +428,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 19,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -454,7 +454,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 34,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -479,7 +479,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 6,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -503,7 +503,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 5,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -527,7 +527,7 @@
    "ultimo_comentario": "2026-10-01",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 60,
+   "dias_parada": 62,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -551,7 +551,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 14,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -575,7 +575,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -601,7 +601,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 26,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -627,7 +627,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 25,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -653,7 +653,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 8,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -677,7 +677,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 21,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -701,7 +701,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 7,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -725,7 +725,7 @@
    "ultimo_comentario": "2026-10-29",
    "ultimo_autor": "Luiza",
    "comentarios": 5,
-   "dias_parada": 32,
+   "dias_parada": 34,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -749,7 +749,7 @@
    "ultimo_comentario": "2026-10-01",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 60,
+   "dias_parada": 62,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -773,7 +773,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 1,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -798,7 +798,7 @@
    "ultimo_comentario": "2026-10-14",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 47,
+   "dias_parada": 49,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -822,7 +822,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -847,7 +847,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 11,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -871,7 +871,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -893,7 +893,7 @@
    "ultimo_comentario": "2026-09-18",
    "ultimo_autor": "Gabi",
    "comentarios": 7,
-   "dias_parada": 73,
+   "dias_parada": 75,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -917,7 +917,7 @@
    "ultimo_comentario": "2026-09-17",
    "ultimo_autor": "João",
    "comentarios": 5,
-   "dias_parada": 74,
+   "dias_parada": 76,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -939,7 +939,7 @@
    "ultimo_comentario": "2026-09-17",
    "ultimo_autor": "João",
    "comentarios": 6,
-   "dias_parada": 74,
+   "dias_parada": 76,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -963,7 +963,7 @@
    "ultimo_comentario": "2026-09-17",
    "ultimo_autor": "João",
    "comentarios": 3,
-   "dias_parada": 74,
+   "dias_parada": 76,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -987,7 +987,7 @@
    "ultimo_comentario": "2026-09-14",
    "ultimo_autor": "Gabi",
    "comentarios": 9,
-   "dias_parada": 77,
+   "dias_parada": 79,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1009,7 +1009,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 17,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1033,7 +1033,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 24,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1057,7 +1057,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1082,7 +1082,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 26,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1106,7 +1106,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1130,7 +1130,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1154,7 +1154,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 5,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1178,7 +1178,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -1202,7 +1202,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 3,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1226,7 +1226,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 11,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1250,7 +1250,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1274,7 +1274,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1298,7 +1298,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1322,7 +1322,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 8,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1346,7 +1346,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1370,7 +1370,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1392,7 +1392,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 16,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1414,7 +1414,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1438,7 +1438,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1460,7 +1460,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -1485,7 +1485,7 @@
    "ultimo_comentario": "2026-10-19",
    "ultimo_autor": "Luiza",
    "comentarios": 9,
-   "dias_parada": 42,
+   "dias_parada": 44,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1507,7 +1507,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1529,7 +1529,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 104,
+   "dias_parada": 106,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1553,7 +1553,7 @@
    "ultimo_comentario": "2026-10-02",
    "ultimo_autor": "Manu",
    "comentarios": 18,
-   "dias_parada": 59,
+   "dias_parada": 61,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1575,7 +1575,7 @@
    "ultimo_comentario": "2026-09-14",
    "ultimo_autor": "Gabi",
    "comentarios": 4,
-   "dias_parada": 77,
+   "dias_parada": 79,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1601,7 +1601,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 4,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1623,7 +1623,7 @@
    "ultimo_comentario": "2026-09-02",
    "ultimo_autor": "Gabi",
    "comentarios": 2,
-   "dias_parada": 89,
+   "dias_parada": 91,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1645,7 +1645,7 @@
    "ultimo_comentario": "2026-10-02",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 59,
+   "dias_parada": 61,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1669,7 +1669,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1691,7 +1691,7 @@
    "ultimo_comentario": "2026-09-01",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 90,
+   "dias_parada": 92,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1713,7 +1713,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 10,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1738,7 +1738,7 @@
    "ultimo_comentario": "2026-10-19",
    "ultimo_autor": "Luiza",
    "comentarios": 10,
-   "dias_parada": 42,
+   "dias_parada": 44,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1760,7 +1760,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 16,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1782,7 +1782,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 18,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1807,7 +1807,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 14,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1829,7 +1829,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 8,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -1854,7 +1854,7 @@
    "ultimo_comentario": "2026-09-18",
    "ultimo_autor": "Gabi",
    "comentarios": 19,
-   "dias_parada": 73,
+   "dias_parada": 75,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1869,17 +1869,17 @@
    "prazo": "2026-12-01",
    "inicio": "2026-08-18",
    "criada": "2026-08-18",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Manu"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 11,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 12,
+   "dias_parada": 0,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -1900,7 +1900,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -1922,7 +1922,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 7,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -1944,7 +1944,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 8,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -1966,7 +1966,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 12,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -1988,7 +1988,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2012,7 +2012,7 @@
    "ultimo_comentario": "2026-09-01",
    "ultimo_autor": "Manu",
    "comentarios": 5,
-   "dias_parada": 90,
+   "dias_parada": 92,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2036,7 +2036,7 @@
    "ultimo_comentario": "2026-09-18",
    "ultimo_autor": "Gabi",
    "comentarios": 12,
-   "dias_parada": 73,
+   "dias_parada": 75,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2060,7 +2060,7 @@
    "ultimo_comentario": "2026-09-16",
    "ultimo_autor": "Gabi",
    "comentarios": 9,
-   "dias_parada": 75,
+   "dias_parada": 77,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2085,7 +2085,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 9,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2107,7 +2107,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2132,7 +2132,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 3,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2154,7 +2154,7 @@
    "ultimo_comentario": "2026-09-19",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 72,
+   "dias_parada": 74,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2169,18 +2169,18 @@
    "prazo": "2026-12-07",
    "inicio": "2026-08-19",
    "criada": "2026-08-19",
-   "atualizada": "2026-11-28",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Manu",
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-28",
-   "ultimo_autor": "Manu",
-   "comentarios": 7,
-   "dias_parada": 2,
-   "sugestao": "Parece concluída: confirmar e fechar",
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 8,
+   "dias_parada": 0,
+   "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -2201,7 +2201,7 @@
    "ultimo_comentario": "2026-09-15",
    "ultimo_autor": "Gabi",
    "comentarios": 4,
-   "dias_parada": 76,
+   "dias_parada": 78,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2226,7 +2226,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 6,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2248,7 +2248,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 12,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -2270,7 +2270,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2292,7 +2292,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2317,7 +2317,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 5,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2341,7 +2341,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2363,7 +2363,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 15,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2385,7 +2385,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2407,7 +2407,7 @@
    "ultimo_comentario": "2026-10-02",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 59,
+   "dias_parada": 61,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2431,7 +2431,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 8,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2453,7 +2453,7 @@
    "ultimo_comentario": "2026-11-18",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 12,
+   "dias_parada": 14,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2475,7 +2475,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2497,7 +2497,7 @@
    "ultimo_comentario": "2026-10-01",
    "ultimo_autor": "Gabi",
    "comentarios": 3,
-   "dias_parada": 60,
+   "dias_parada": 62,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2521,7 +2521,7 @@
    "ultimo_comentario": "2026-10-19",
    "ultimo_autor": "Luiza",
    "comentarios": 1,
-   "dias_parada": 42,
+   "dias_parada": 44,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2545,7 +2545,7 @@
    "ultimo_comentario": "2026-09-11",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 80,
+   "dias_parada": 82,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2569,8 +2569,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -2593,7 +2593,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 1,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2615,7 +2615,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -2637,7 +2637,7 @@
    "ultimo_comentario": "2026-10-07",
    "ultimo_autor": "Gabi",
    "comentarios": 2,
-   "dias_parada": 54,
+   "dias_parada": 56,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2659,7 +2659,7 @@
    "ultimo_comentario": "2026-09-14",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 77,
+   "dias_parada": 79,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2684,7 +2684,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 21,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2706,7 +2706,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -2731,7 +2731,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 11,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2753,7 +2753,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 10,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2775,7 +2775,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 2,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2797,7 +2797,7 @@
    "ultimo_comentario": "2026-10-02",
    "ultimo_autor": "Gabi",
    "comentarios": 7,
-   "dias_parada": 59,
+   "dias_parada": 61,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2819,7 +2819,7 @@
    "ultimo_comentario": "2026-10-01",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 60,
+   "dias_parada": 62,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2841,7 +2841,7 @@
    "ultimo_comentario": "2026-10-01",
    "ultimo_autor": "Gabi",
    "comentarios": 8,
-   "dias_parada": 60,
+   "dias_parada": 62,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2865,8 +2865,8 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 2,
-   "sugestao": "Em dia",
+   "dias_parada": 4,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -2887,7 +2887,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2909,7 +2909,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "João",
    "comentarios": 5,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2934,7 +2934,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2958,7 +2958,7 @@
    "ultimo_comentario": "2026-08-27",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 95,
+   "dias_parada": 97,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -2982,7 +2982,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "João",
    "comentarios": 4,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3007,7 +3007,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3033,7 +3033,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 21,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3057,7 +3057,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 10,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3082,7 +3082,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 11,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3106,7 +3106,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 5,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3130,7 +3130,7 @@
    "ultimo_comentario": "2026-09-22",
    "ultimo_autor": "Gabi",
    "comentarios": 6,
-   "dias_parada": 69,
+   "dias_parada": 71,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3154,7 +3154,7 @@
    "ultimo_comentario": "2026-10-06",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 55,
+   "dias_parada": 57,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3178,7 +3178,7 @@
    "ultimo_comentario": "2026-09-17",
    "ultimo_autor": "João",
    "comentarios": 4,
-   "dias_parada": 74,
+   "dias_parada": 76,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3204,7 +3204,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 7,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3226,7 +3226,7 @@
    "ultimo_comentario": "2026-09-29",
    "ultimo_autor": "Thiago (Ghost)",
    "comentarios": 1,
-   "dias_parada": 62,
+   "dias_parada": 64,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3250,7 +3250,7 @@
    "ultimo_comentario": "2026-09-18",
    "ultimo_autor": "João",
    "comentarios": 4,
-   "dias_parada": 73,
+   "dias_parada": 75,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3275,7 +3275,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 15,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3300,7 +3300,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -3325,7 +3325,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -3347,7 +3347,7 @@
    "ultimo_comentario": "2026-09-24",
    "ultimo_autor": "Gabi",
    "comentarios": 12,
-   "dias_parada": 67,
+   "dias_parada": 69,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3371,7 +3371,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 5,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3396,7 +3396,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 8,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -3420,8 +3420,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -3444,7 +3444,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3469,7 +3469,7 @@
    "ultimo_comentario": "2026-10-05",
    "ultimo_autor": "Luiza",
    "comentarios": 13,
-   "dias_parada": 56,
+   "dias_parada": 58,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3494,7 +3494,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 3,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3516,7 +3516,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3538,7 +3538,7 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 15,
-   "dias_parada": 2,
+   "dias_parada": 4,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3560,7 +3560,7 @@
    "ultimo_comentario": "2026-09-24",
    "ultimo_autor": "Gabi",
    "comentarios": 8,
-   "dias_parada": 67,
+   "dias_parada": 69,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3582,7 +3582,7 @@
    "ultimo_comentario": "2026-08-28",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 94,
+   "dias_parada": 96,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3604,7 +3604,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 97,
+   "dias_parada": 99,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3626,7 +3626,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 97,
+   "dias_parada": 99,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3650,7 +3650,7 @@
    "ultimo_comentario": "2026-09-29",
    "ultimo_autor": "Luiza",
    "comentarios": 9,
-   "dias_parada": 62,
+   "dias_parada": 64,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3674,7 +3674,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 5,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3698,7 +3698,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "Luiza",
    "comentarios": 7,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3724,7 +3724,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 45,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -3746,7 +3746,7 @@
    "ultimo_comentario": "2026-09-24",
    "ultimo_autor": "Gabi",
    "comentarios": 10,
-   "dias_parada": 67,
+   "dias_parada": 69,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3771,7 +3771,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -3796,7 +3796,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -3820,7 +3820,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -3844,7 +3844,7 @@
    "ultimo_comentario": "2026-09-10",
    "ultimo_autor": "Manu",
    "comentarios": 9,
-   "dias_parada": 81,
+   "dias_parada": 83,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3866,7 +3866,7 @@
    "ultimo_comentario": "2026-08-28",
    "ultimo_autor": "Gabi",
    "comentarios": 1,
-   "dias_parada": 94,
+   "dias_parada": 96,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3890,8 +3890,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -3912,7 +3912,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 7,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3938,7 +3938,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 17,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -3953,7 +3953,7 @@
    "prazo": "2026-12-01",
    "inicio": "2026-09-30",
    "criada": "2026-09-30",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Manu",
@@ -3961,11 +3961,11 @@
     "Otávio"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 8,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 15,
+   "dias_parada": 0,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -3986,7 +3986,7 @@
    "ultimo_comentario": "2026-10-09",
    "ultimo_autor": "externo",
    "comentarios": 5,
-   "dias_parada": 52,
+   "dias_parada": 54,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4011,7 +4011,7 @@
    "ultimo_comentario": "2026-10-15",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 46,
+   "dias_parada": 48,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4037,7 +4037,7 @@
    "ultimo_comentario": "2026-10-15",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 46,
+   "dias_parada": 48,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4062,7 +4062,7 @@
    "ultimo_comentario": "2026-10-15",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 46,
+   "dias_parada": 48,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4087,7 +4087,7 @@
    "ultimo_comentario": "2026-10-15",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 46,
+   "dias_parada": 48,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4112,7 +4112,7 @@
    "ultimo_comentario": "2026-10-15",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 46,
+   "dias_parada": 48,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4134,7 +4134,7 @@
    "ultimo_comentario": "2026-10-08",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 53,
+   "dias_parada": 55,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4156,7 +4156,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 52,
+   "dias_parada": 54,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4178,7 +4178,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 52,
+   "dias_parada": 54,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4200,7 +4200,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 52,
+   "dias_parada": 54,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4222,7 +4222,7 @@
    "ultimo_comentario": "2026-10-09",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 52,
+   "dias_parada": 54,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4244,7 +4244,7 @@
    "ultimo_comentario": "2026-10-09",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 52,
+   "dias_parada": 54,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4269,7 +4269,7 @@
    "ultimo_comentario": "2026-10-29",
    "ultimo_autor": "Luiza",
    "comentarios": 4,
-   "dias_parada": 32,
+   "dias_parada": 34,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4291,7 +4291,7 @@
    "ultimo_comentario": "2026-10-14",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 47,
+   "dias_parada": 49,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4313,7 +4313,7 @@
    "ultimo_comentario": "2026-10-14",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 47,
+   "dias_parada": 49,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4338,7 +4338,7 @@
    "ultimo_comentario": "2026-10-26",
    "ultimo_autor": "Luiza",
    "comentarios": 6,
-   "dias_parada": 35,
+   "dias_parada": 37,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4363,7 +4363,7 @@
    "ultimo_comentario": "2026-10-26",
    "ultimo_autor": "Luiza",
    "comentarios": 4,
-   "dias_parada": 35,
+   "dias_parada": 37,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4388,7 +4388,7 @@
    "ultimo_comentario": "2026-10-26",
    "ultimo_autor": "Luiza",
    "comentarios": 4,
-   "dias_parada": 35,
+   "dias_parada": 37,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4413,7 +4413,7 @@
    "ultimo_comentario": "2026-10-26",
    "ultimo_autor": "Luiza",
    "comentarios": 4,
-   "dias_parada": 35,
+   "dias_parada": 37,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4438,7 +4438,7 @@
    "ultimo_comentario": "2026-10-26",
    "ultimo_autor": "Luiza",
    "comentarios": 2,
-   "dias_parada": 35,
+   "dias_parada": 37,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4463,7 +4463,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -4487,8 +4487,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -4502,16 +4502,16 @@
    "prazo": "2026-12-04",
    "inicio": "2026-10-15",
    "criada": "2026-10-15",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "Luiza",
     "Otávio"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 1,
+   "ultimo_comentario": "2026-12-01",
+   "ultimo_autor": "Otávio",
+   "comentarios": 2,
    "dias_parada": 1,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
@@ -4536,7 +4536,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -4551,18 +4551,18 @@
    "prazo": "2026-11-30",
    "inicio": "2026-10-15",
    "criada": "2026-10-15",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "Luiza",
     "Victor"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-30",
+   "ultimo_comentario": "2026-12-01",
    "ultimo_autor": "Manu",
-   "comentarios": 5,
-   "dias_parada": 0,
-   "sugestao": "Em dia",
+   "comentarios": 6,
+   "dias_parada": 1,
+   "sugestao": "Parece concluída: confirmar e fechar",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -4586,7 +4586,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 12,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4611,7 +4611,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 21,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4635,8 +4635,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -4660,7 +4660,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4684,7 +4684,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 1,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4709,7 +4709,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 2,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4733,7 +4733,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 2,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4758,7 +4758,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 1,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4783,7 +4783,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 3,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4808,7 +4808,7 @@
    "ultimo_comentario": "2026-11-07",
    "ultimo_autor": "Luiza",
    "comentarios": 1,
-   "dias_parada": 23,
+   "dias_parada": 25,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4830,7 +4830,7 @@
    "ultimo_comentario": "2026-10-27",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 34,
+   "dias_parada": 36,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4852,7 +4852,7 @@
    "ultimo_comentario": "2026-10-27",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 34,
+   "dias_parada": 36,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4877,7 +4877,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 6,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4899,7 +4899,7 @@
    "ultimo_comentario": "2026-10-30",
    "ultimo_autor": "externo",
    "comentarios": 2,
-   "dias_parada": 31,
+   "dias_parada": 33,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4921,7 +4921,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 5,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -4947,7 +4947,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 22,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4973,7 +4973,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 10,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -4995,7 +4995,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5017,7 +5017,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 14,
+   "dias_parada": 16,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5039,7 +5039,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 14,
+   "dias_parada": 16,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5063,7 +5063,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 27,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5078,15 +5078,15 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-19",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-01",
    "fechada": "2026-11-29",
    "responsaveis": [
     "Victor"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 6,
+   "ultimo_comentario": "2026-12-01",
+   "ultimo_autor": "Victor",
+   "comentarios": 7,
    "dias_parada": 1,
    "sugestao": null,
    "estado_github": "CLOSED",
@@ -5112,7 +5112,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 11,
+   "dias_parada": 13,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5137,7 +5137,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 11,
+   "dias_parada": 13,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5161,7 +5161,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 11,
+   "dias_parada": 13,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5185,7 +5185,7 @@
    "ultimo_comentario": "2026-11-20",
    "ultimo_autor": "Victor",
    "comentarios": 1,
-   "dias_parada": 10,
+   "dias_parada": 12,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5207,7 +5207,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5231,7 +5231,7 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "Victor",
    "comentarios": 23,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5246,15 +5246,15 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-23",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-01",
    "fechada": "2026-11-29",
    "responsaveis": [
     "Victor"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
+   "ultimo_comentario": "2026-12-01",
    "ultimo_autor": "Manu",
-   "comentarios": 1,
+   "comentarios": 2,
    "dias_parada": 1,
    "sugestao": null,
    "estado_github": "CLOSED",
@@ -5270,18 +5270,18 @@
    "prazo": "2026-11-30",
    "inicio": null,
    "criada": "2026-11-24",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Otávio",
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-30",
-   "ultimo_autor": "Manu",
-   "comentarios": 5,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 7,
    "dias_parada": 0,
-   "sugestao": "Em dia",
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5304,7 +5304,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 8,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5326,7 +5326,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 12,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5341,15 +5341,15 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-25",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-01",
    "fechada": "2026-11-29",
    "responsaveis": [
     "Victor"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 19,
+   "ultimo_comentario": "2026-12-01",
+   "ultimo_autor": "Victor",
+   "comentarios": 25,
    "dias_parada": 1,
    "sugestao": null,
    "estado_github": "CLOSED",
@@ -5372,7 +5372,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5387,17 +5387,17 @@
    "prazo": "2026-12-01",
    "inicio": "2026-11-26",
    "criada": "2026-11-26",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-30",
-   "ultimo_autor": "Otávio",
-   "comentarios": 8,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "Luiza",
+   "comentarios": 11,
    "dias_parada": 0,
-   "sugestao": "Em dia",
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5411,16 +5411,16 @@
    "prazo": "2026-12-14",
    "inicio": "2026-11-26",
    "criada": "2026-11-26",
-   "atualizada": "2026-11-26",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": null,
-   "ultimo_autor": "?",
-   "comentarios": 0,
-   "dias_parada": 4,
+   "ultimo_comentario": "2026-12-01",
+   "ultimo_autor": "Manu",
+   "comentarios": 3,
+   "dias_parada": 1,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5435,15 +5435,15 @@
    "prazo": "2026-12-21",
    "inicio": "2026-11-26",
    "criada": "2026-11-26",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
+   "ultimo_comentario": "2026-12-01",
    "ultimo_autor": "Manu",
-   "comentarios": 1,
+   "comentarios": 4,
    "dias_parada": 1,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
@@ -5468,7 +5468,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 10,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5492,7 +5492,7 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "externo",
    "comentarios": 2,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5516,7 +5516,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5540,8 +5540,8 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 0,
-   "sugestao": "Em dia",
+   "dias_parada": 2,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5555,16 +5555,16 @@
    "prazo": "2026-11-28",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": "2026-11-29",
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 3,
-   "dias_parada": 1,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 7,
+   "dias_parada": 0,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5588,13 +5588,13 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "externo",
    "comentarios": 2,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": "Parece concluída: confirmar e fechar",
    "estado_github": "CLOSED",
    "fora_do_board": false
   },
   {
-   "titulo": "TMK · SushiTone · confirmar nome, preço e data e liberar a imagem das 2 modelos do Reels",
+   "titulo": "TMK · Mini SushiTone · confirmar nome, preço e data e liberar a imagem das 2 modelos do Reels",
    "url": "https://github.com/dev-seven7/cs-temakeria-universitaria/issues/260",
    "repo": "cs-temakeria-universitaria",
    "marca": "Sem marca",
@@ -5603,17 +5603,17 @@
    "prazo": "2026-12-01",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
+   "ultimo_comentario": "2026-12-02",
    "ultimo_autor": "Manu",
-   "comentarios": 5,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "comentarios": 9,
+   "dias_parada": 0,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5627,17 +5627,17 @@
    "prazo": "2026-12-04",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 1,
-   "dias_parada": 1,
-   "sugestao": "Parece concluída: confirmar e fechar",
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 3,
+   "dias_parada": 0,
+   "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5660,8 +5660,8 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "externo",
    "comentarios": 1,
-   "dias_parada": 3,
-   "sugestao": "Em dia",
+   "dias_parada": 5,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5675,17 +5675,17 @@
    "prazo": "2026-11-30",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
+   "ultimo_comentario": "2026-12-02",
    "ultimo_autor": "Manu",
-   "comentarios": 2,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "comentarios": 4,
+   "dias_parada": 0,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5708,7 +5708,7 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "externo",
    "comentarios": 2,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": "Em dia",
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5732,7 +5732,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -5756,8 +5756,8 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 3,
-   "sugestao": "Em dia",
+   "dias_parada": 5,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5780,7 +5780,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5804,8 +5804,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5828,7 +5828,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5852,7 +5852,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5876,7 +5876,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5891,17 +5891,17 @@
    "prazo": "2026-12-11",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-27",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-27",
+   "ultimo_comentario": "2026-12-02",
    "ultimo_autor": "externo",
-   "comentarios": 1,
-   "dias_parada": 3,
-   "sugestao": "Em dia",
+   "comentarios": 3,
+   "dias_parada": 0,
+   "sugestao": "Parece concluída: confirmar e fechar",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5924,8 +5924,8 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 3,
-   "sugestao": "Em dia",
+   "dias_parada": 5,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5948,8 +5948,8 @@
    "ultimo_comentario": "2026-11-28",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 2,
-   "sugestao": "Em dia",
+   "dias_parada": 4,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -5972,7 +5972,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -5996,7 +5996,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6018,7 +6018,7 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "Victor",
    "comentarios": 1,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": "Parece concluída: confirmar e fechar",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6042,7 +6042,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "externo",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -6066,7 +6066,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "externo",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -6090,7 +6090,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "externo",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -6114,13 +6114,13 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "externo",
    "comentarios": 4,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
   },
   {
-   "titulo": "TMK · Peça · SushiTone · Feed · ceia alternativa",
+   "titulo": "TMK · Peça · Mini SushiTone · Feed · ceia alternativa",
    "url": "https://github.com/dev-seven7/cs-temakeria-universitaria/issues/281",
    "repo": "cs-temakeria-universitaria",
    "marca": "Sem marca",
@@ -6129,16 +6129,16 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 5,
-   "dias_parada": 1,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 8,
+   "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6153,17 +6153,17 @@
    "prazo": "2026-11-30",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-30",
-   "ultimo_autor": "Manu",
-   "comentarios": 2,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 3,
    "dias_parada": 0,
-   "sugestao": "Em dia",
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6177,22 +6177,22 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-29",
+   "ultimo_comentario": "2026-12-02",
    "ultimo_autor": "externo",
-   "comentarios": 2,
-   "dias_parada": 1,
+   "comentarios": 7,
+   "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
   {
-   "titulo": "TMK · Peça · SushiTone · Story · ceia alternativa",
+   "titulo": "TMK · Peça · Mini SushiTone · Story · ceia alternativa",
    "url": "https://github.com/dev-seven7/cs-temakeria-universitaria/issues/284",
    "repo": "cs-temakeria-universitaria",
    "marca": "Sem marca",
@@ -6201,16 +6201,16 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 5,
-   "dias_parada": 1,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 8,
+   "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6225,15 +6225,15 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-30",
-   "ultimo_autor": "Manu",
-   "comentarios": 1,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 2,
    "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
@@ -6258,7 +6258,7 @@
    "ultimo_comentario": "2026-11-27",
    "ultimo_autor": "externo",
    "comentarios": 3,
-   "dias_parada": 3,
+   "dias_parada": 5,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -6273,15 +6273,15 @@
    "prazo": "2026-12-04",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "emeric-alt"
    ],
    "sub": true,
-   "ultimo_comentario": "2026-11-30",
-   "ultimo_autor": "Manu",
-   "comentarios": 3,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 8,
    "dias_parada": 0,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
@@ -6304,7 +6304,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": null,
    "estado_github": "CLOSED",
    "fora_do_board": false
@@ -6319,17 +6319,17 @@
    "prazo": "2026-12-01",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "Victor"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-30",
+   "ultimo_comentario": "2026-12-01",
    "ultimo_autor": "Victor",
-   "comentarios": 9,
-   "dias_parada": 0,
-   "sugestao": "Em dia",
+   "comentarios": 13,
+   "dias_parada": 1,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6352,8 +6352,8 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 5,
-   "dias_parada": 0,
-   "sugestao": "Em dia",
+   "dias_parada": 2,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6376,8 +6376,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 5,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6401,8 +6401,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6416,16 +6416,16 @@
    "prazo": "2026-12-04",
    "inicio": null,
    "criada": "2026-11-09",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "Luiza",
     "Otávio"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
+   "ultimo_comentario": "2026-12-01",
    "ultimo_autor": "Manu",
-   "comentarios": 6,
+   "comentarios": 7,
    "dias_parada": 1,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
@@ -6435,22 +6435,22 @@
    "titulo": "Brand-kit Øliver's: completar pro Protocolo-19 (até 17/11)",
    "url": "https://github.com/dev-seven7/cs-olivers/issues/260",
    "repo": "cs-olivers",
-   "marca": "Sem marca",
-   "status": "Backlog",
+   "marca": "Øliver's",
+   "status": "In progress",
    "prioridade": null,
-   "prazo": "2026-12-01",
+   "prazo": "2026-12-07",
    "inicio": null,
    "criada": "2026-11-12",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "Manu",
     "Luiza"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
+   "ultimo_comentario": "2026-12-01",
    "ultimo_autor": "Manu",
-   "comentarios": 3,
+   "comentarios": 5,
    "dias_parada": 1,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
@@ -6476,7 +6476,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 10,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6501,7 +6501,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6525,8 +6525,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6547,7 +6547,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6573,7 +6573,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 1,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6588,7 +6588,7 @@
    "prazo": "2026-12-04",
    "inicio": null,
    "criada": "2026-11-27",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Manu",
@@ -6597,9 +6597,9 @@
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-30",
+   "ultimo_comentario": "2026-12-02",
    "ultimo_autor": "Manu",
-   "comentarios": 4,
+   "comentarios": 10,
    "dias_parada": 0,
    "sugestao": "Em dia",
    "estado_github": "OPEN",
@@ -6615,7 +6615,7 @@
    "prazo": "2026-12-01",
    "inicio": null,
    "criada": "2026-11-12",
-   "atualizada": "2026-11-29",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Manu",
@@ -6623,11 +6623,11 @@
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-29",
-   "ultimo_autor": "Manu",
-   "comentarios": 4,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 6,
+   "dias_parada": 0,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6648,8 +6648,8 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 2,
-   "dias_parada": 1,
-   "sugestao": "Em dia",
+   "dias_parada": 3,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6673,8 +6673,8 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 4,
-   "dias_parada": 0,
-   "sugestao": "Em dia",
+   "dias_parada": 2,
+   "sugestao": "Prazo vencido: renovar prazo",
    "estado_github": "OPEN",
    "fora_do_board": false
   },
@@ -6688,16 +6688,16 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-30",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-01",
    "fechada": null,
    "responsaveis": [
     "Manu"
    ],
    "sub": false,
-   "ultimo_comentario": null,
-   "ultimo_autor": "?",
-   "comentarios": 0,
-   "dias_parada": 0,
+   "ultimo_comentario": "2026-12-01",
+   "ultimo_autor": "Manu",
+   "comentarios": 1,
+   "dias_parada": 1,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6712,15 +6712,15 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-30",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Victor"
    ],
    "sub": false,
-   "ultimo_comentario": null,
-   "ultimo_autor": "?",
-   "comentarios": 0,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "Luiza",
+   "comentarios": 4,
    "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
@@ -6745,7 +6745,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6769,7 +6769,7 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
@@ -6784,7 +6784,7 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-30",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Luiza",
@@ -6792,9 +6792,9 @@
     "emeric-alt"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-30",
-   "ultimo_autor": "Otávio",
-   "comentarios": 2,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "Manu",
+   "comentarios": 9,
    "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
@@ -6820,10 +6820,324 @@
    "ultimo_comentario": null,
    "ultimo_autor": "?",
    "comentarios": 0,
+   "dias_parada": 2,
+   "sugestao": "Sem prazo: definir",
+   "estado_github": "OPEN",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Dezembro · Editar novos conteúdos a partir do acervo do Drive (mapa da Manu)",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/270",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Ready",
+   "prioridade": "P1-Alta",
+   "prazo": "2026-12-04",
+   "inicio": "2026-12-01",
+   "criada": "2026-12-01",
+   "atualizada": "2026-12-01",
+   "fechada": null,
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": null,
+   "ultimo_autor": "?",
+   "comentarios": 0,
+   "dias_parada": 1,
+   "sugestao": "Em dia",
+   "estado_github": "OPEN",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Engajado do Mês · Edição especial de Natal · post no ar até 07/12",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/271",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Ready",
+   "prioridade": "P1-Alta",
+   "prazo": "2026-12-07",
+   "inicio": "2026-12-01",
+   "criada": "2026-12-01",
+   "atualizada": "2026-12-01",
+   "fechada": null,
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": "2026-12-01",
+   "ultimo_autor": "Manu",
+   "comentarios": 2,
+   "dias_parada": 1,
+   "sugestao": "Em dia",
+   "estado_github": "OPEN",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Post de agradecimento aos fornecedores da Black Friday · pedido do Matheus",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/272",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Done",
+   "prioridade": "P1-Alta",
+   "prazo": "2026-12-03",
+   "inicio": "2026-12-01",
+   "criada": "2026-12-01",
+   "atualizada": "2026-12-02",
+   "fechada": "2026-12-01",
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 6,
+   "dias_parada": 0,
+   "sugestao": null,
+   "estado_github": "CLOSED",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "📣 🥩 OGRO · Regiões em atenção · plano para Copacabana, Macaé, Araruama e Ilha (novembro) + verba atualizada",
+   "url": "https://github.com/dev-seven7/cs-ogro-steaks/issues/60",
+   "repo": "cs-ogro-steaks",
+   "marca": "Sem marca",
+   "status": "In progress",
+   "prioridade": "P1-Alta",
+   "prazo": null,
+   "inicio": null,
+   "criada": "2026-12-01",
+   "atualizada": "2026-12-01",
+   "fechada": null,
+   "responsaveis": [
+    "Victor"
+   ],
+   "sub": false,
+   "ultimo_comentario": "2026-12-01",
+   "ultimo_autor": "Victor",
+   "comentarios": 4,
+   "dias_parada": 1,
+   "sugestao": "Sem prazo: definir",
+   "estado_github": "OPEN",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Rabanada · Estático Grinch · feed e stories 03/12 18h15",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/273",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Done",
+   "prioridade": "P1-Alta",
+   "prazo": "2026-12-03",
+   "inicio": null,
+   "criada": "2026-12-01",
+   "atualizada": "2026-12-02",
+   "fechada": "2026-12-02",
+   "responsaveis": [
+    "Manu",
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 4,
+   "dias_parada": 0,
+   "sugestao": null,
+   "estado_github": "CLOSED",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Lapa · Novos criativos de tráfego · no ar até sex 04/12",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/275",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Ready",
+   "prioridade": "P1-Alta",
+   "prazo": "2026-12-04",
+   "inicio": null,
+   "criada": "2026-12-01",
+   "atualizada": "2026-12-01",
+   "fechada": null,
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": null,
+   "ultimo_autor": "?",
+   "comentarios": 0,
+   "dias_parada": 1,
+   "sugestao": "Em dia",
+   "estado_github": "OPEN",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "🎬 🥩 OGRO · Carrossel cinematográfico \"Sessão Dupla\" · Buffett + Michael Caine (02/12)",
+   "url": "https://github.com/dev-seven7/cs-ogro-steaks/issues/61",
+   "repo": "cs-ogro-steaks",
+   "marca": "Sem marca",
+   "status": "Backlog",
+   "prioridade": null,
+   "prazo": null,
+   "inicio": null,
+   "criada": "2026-12-02",
+   "atualizada": "2026-12-02",
+   "fechada": null,
+   "responsaveis": [],
+   "sub": false,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "Victor",
+   "comentarios": 9,
    "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Trend · Homenagem Buffett e Caine · carrossel pro desafio do grupo · feed 02/12 12h05",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/276",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Done",
+   "prioridade": "P1-Alta",
+   "prazo": "2026-12-02",
+   "inicio": null,
+   "criada": "2026-12-02",
+   "atualizada": "2026-12-02",
+   "fechada": "2026-12-02",
+   "responsaveis": [
+    "Manu",
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 2,
+   "dias_parada": 0,
+   "sugestao": null,
+   "estado_github": "CLOSED",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Feed · \"Faria de tudo pra ficar trincado até o verão\" · 04/12 17h",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/277",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Done",
+   "prioridade": "P2-Media",
+   "prazo": "2026-12-04",
+   "inicio": null,
+   "criada": "2026-12-02",
+   "atualizada": "2026-12-02",
+   "fechada": "2026-12-02",
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 2,
+   "dias_parada": 0,
+   "sugestao": null,
+   "estado_github": "CLOSED",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Feed · Reels \"Presencial na Øliver's\" (POV mkt) · 05/12 17h35",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/278",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Done",
+   "prioridade": "P2-Media",
+   "prazo": "2026-12-05",
+   "inicio": null,
+   "criada": "2026-12-02",
+   "atualizada": "2026-12-02",
+   "fechada": "2026-12-02",
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 2,
+   "dias_parada": 0,
+   "sugestao": null,
+   "estado_github": "CLOSED",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Feed · Carrossel \"Quem é você na mesa da Øliver's\" · 06/12 17h05",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/279",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "Done",
+   "prioridade": "P2-Media",
+   "prazo": "2026-12-06",
+   "inicio": null,
+   "criada": "2026-12-02",
+   "atualizada": "2026-12-02",
+   "fechada": "2026-12-02",
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "externo",
+   "comentarios": 2,
+   "dias_parada": 0,
+   "sugestao": null,
+   "estado_github": "CLOSED",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Retrospectiva 2026 · carrossel \"Suas faixas de 2026\" no embalo da retrospectiva do Spotify",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/280",
+   "repo": "cs-olivers",
+   "marca": "Øliver's",
+   "status": "In review",
+   "prioridade": "P1-Alta",
+   "prazo": null,
+   "inicio": null,
+   "criada": "2026-12-02",
+   "atualizada": "2026-12-02",
+   "fechada": null,
+   "responsaveis": [
+    "dudagruporob"
+   ],
+   "sub": true,
+   "ultimo_comentario": null,
+   "ultimo_autor": "?",
+   "comentarios": 0,
+   "dias_parada": 0,
+   "sugestao": "Sem prazo: definir",
+   "estado_github": "OPEN",
+   "fora_do_board": false
+  },
+  {
+   "titulo": "OLV · Copacabana · Plano de ação URGENTE · influs zona sul + criativos + B2B + disparos",
+   "url": "https://github.com/dev-seven7/cs-olivers/issues/274",
+   "repo": "cs-olivers",
+   "marca": "Sem marca",
+   "status": "Backlog",
+   "prioridade": null,
+   "prazo": null,
+   "inicio": null,
+   "criada": "2026-12-01",
+   "atualizada": "2026-12-02",
+   "fechada": null,
+   "responsaveis": [
+    "Manu",
+    "Luiza",
+    "dudagruporob"
+   ],
+   "sub": false,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "Luiza",
+   "comentarios": 5,
+   "dias_parada": 0,
+   "sugestao": "Sem prazo: definir",
+   "estado_github": "OPEN",
+   "fora_do_board": true
   },
   {
    "titulo": "Brand-kit Lang's 1774: completar pro Protocolo-19 (até 17/11)",
@@ -6844,7 +7158,7 @@
    "ultimo_comentario": "2026-11-29",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 1,
+   "dias_parada": 3,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": true
@@ -6869,7 +7183,7 @@
    "ultimo_comentario": "2026-11-30",
    "ultimo_autor": "Manu",
    "comentarios": 3,
-   "dias_parada": 0,
+   "dias_parada": 2,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
    "fora_do_board": true
@@ -6884,7 +7198,7 @@
    "prazo": null,
    "inicio": null,
    "criada": "2026-11-12",
-   "atualizada": "2026-11-30",
+   "atualizada": "2026-12-02",
    "fechada": null,
    "responsaveis": [
     "Luiza",
@@ -6892,9 +7206,9 @@
     "Victor"
    ],
    "sub": false,
-   "ultimo_comentario": "2026-11-30",
-   "ultimo_autor": "Otávio",
-   "comentarios": 10,
+   "ultimo_comentario": "2026-12-02",
+   "ultimo_autor": "Victor",
+   "comentarios": 15,
    "dias_parada": 0,
    "sugestao": "Sem prazo: definir",
    "estado_github": "OPEN",
