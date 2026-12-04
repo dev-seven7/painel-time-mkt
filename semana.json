@@ -1,121 +1,97 @@
 {
  "titulo": "Prioridades da semana · 30/11 a 04/12",
  "hoje": {
-  "titulo": "Quinta 03/12 · home office · Ogro SG: material até 15h30 + entregas dos parceiros a partir das 17h",
+  "titulo": "Sexta 04/12 · gás total pra fechar dezembro · inauguração da Ogro SG",
   "itens": [
    {
-    "id": "x01",
-    "t": "Ogro SG · buscar ecobags, panfletos e cartões de retrovisor e deixar na loja até 15h30",
-    "quem": "Manu"
-   },
-   {
-    "id": "x02",
-    "t": "Ogro SG · pedidos dos 5 parceiros de hoje no modelo, entregas das 18h às 20h30 (De SG pro Mundo às 17h já enviado)",
-    "quem": "Luiza, Victor"
-   },
-   {
-    "id": "x03",
-    "t": "Ogro SG · confirmar quem recebe na sexta e no sábado + completar o mínimo de 10 parceiros",
-    "quem": "Victor, Luiza"
-   },
-   {
-    "id": "x04",
-    "t": "Ogro SG · alerta resumido da inauguração no grupo da Ogro (comunicado já aberto no Databite)",
-    "quem": "Victor"
-   },
-   {
-    "id": "x05",
-    "t": "Ogro · revisar as fotos do cardápio (fundo do Chicken by Ogro), entre sex 04 e seg 07/12",
-    "quem": "Victor"
-   },
-   {
-    "id": "x06",
-    "t": "Réveillon Araruama · vídeo \"reservas abertas\" (sai qui ou sex, quando a LP e o valor fecharem)",
-    "quem": "Duda, Otávio"
-   },
-   {
-    "id": "x07",
-    "t": "Réveillon Araruama · valor com a Clarissa, LP com o Matheus e página pra agência do Erick",
-    "quem": "Manu"
-   },
-   {
-    "id": "x08",
-    "t": "Lapa · criativos de tráfego: 2 de topo, 2 de meio e 2 de fundo até sex 04/12",
-    "quem": "Duda, Otávio"
-   },
-   {
-    "id": "x09",
-    "t": "Copacabana · Reels de tráfego A a E (prazo hoje)",
-    "quem": "Otávio"
-   },
-   {
-    "id": "x10",
-    "t": "Nite Dicas na Øliver's Niterói · visita hoje",
-    "quem": "Manu"
-   },
-   {
-    "id": "x11",
-    "t": "Gatola · comprovação da campanha pro Espaço Z",
-    "quem": "Manu"
-   },
-   {
-    "id": "x12",
-    "t": "Retrospectiva Øliver's 2026 · tela \"2026 em números\" + aprovação",
+    "id": "y01",
+    "t": "Øliver's · feed e stories até 31/12 e link de dezembro fechado",
     "quem": "Duda"
    },
    {
-    "id": "x13",
-    "t": "Christmas Ticket (Øliver's + Coca) · prazo hoje",
-    "quem": "Julia"
+    "id": "y02",
+    "t": "Øliver's · conferir todos os agendamentos feitos no Instagram",
+    "quem": "Duda"
    },
    {
-    "id": "x14",
-    "t": "Campanha-guia de dezembro (nome + arco narrativo) até sex 04/12",
-    "quem": "Duda, Victor, Emeric"
+    "id": "y03",
+    "t": "Copacabana · influs (quem recebe em cada dia) e parceiros B2B",
+    "quem": "Duda"
    },
    {
-    "id": "x15",
-    "t": "Temakeria · ManyChat até 07/12 + ajustes dos stories",
+    "id": "y04",
+    "t": "Réveillon · nova versão do Reels de domingo",
+    "quem": "Duda"
+   },
+   {
+    "id": "y05",
+    "t": "Lapa · criativos de tráfego com a Ghost",
+    "quem": "Duda, Otávio"
+   },
+   {
+    "id": "y06",
+    "t": "Temakeria · link de dezembro de manhã",
     "quem": "Emeric"
    },
    {
-    "id": "x16",
-    "t": "Influs · Pizza de Rabanada, Ogro Bells e continuidade da Copacabana",
+    "id": "y07",
+    "t": "Temakeria · feed e stories até 31/12, pra aprovação e agendamento",
+    "quem": "Emeric"
+   },
+   {
+    "id": "y08",
+    "t": "Ogro · link de dezembro e feed do mês",
+    "quem": "Victor"
+   },
+   {
+    "id": "y09",
+    "t": "Ogro SG · pedidos dos parceiros de hoje e de sábado",
+    "quem": "Victor"
+   },
+   {
+    "id": "y10",
+    "t": "Ogro SG · revisão 360: cardápio, cupons e jornada do cliente",
+    "quem": "Victor"
+   },
+   {
+    "id": "y11",
+    "t": "Ogro · arte da matéria pra moldura",
+    "quem": "Victor"
+   },
+   {
+    "id": "y12",
+    "t": "Passagem de bastão com a Duda e o Emeric",
     "quem": "Luiza"
    },
    {
-    "id": "t02",
-    "t": "Feed da Øliver's agendado até 12/12 (já vai até dom 06/12)",
-    "quem": "Duda, Luiza",
-    "k": "cs-olivers:243"
+    "id": "y13",
+    "t": "Retorno dos parceiros da Ogro e lista dos parceiros de Copacabana no GitHub",
+    "quem": "Luiza"
    },
    {
-    "id": "t03",
-    "t": "Feed da Temakeria agendado até 12/12 (já vai até 07/12)",
-    "quem": "Emeric, Luiza",
-    "k": "cs-temakeria-universitaria:290"
+    "id": "y14",
+    "t": "Agendamentos até 12/12 e apoio nos conteúdos",
+    "quem": "Luiza"
    },
    {
-    "id": "t04",
-    "t": "Feed da Ogro agendado até 12/12 (conferir o que já tem)",
-    "quem": "Victor, Luiza",
-    "k": "cs-ogro-steaks:41"
+    "id": "y15",
+    "t": "Vídeos da Ogro que já têm material",
+    "quem": "Otávio"
    },
    {
-    "id": "t05",
-    "t": "Stories agendados nas 3 marcas, acompanhando os posts",
-    "quem": "Luiza + analistas"
+    "id": "y16",
+    "t": "Criativos da inauguração de Piratininga",
+    "quem": "Otávio"
    },
    {
-    "id": "t20",
-    "t": "Ogro · lista dos influs com o nome do cupom de cada um (ex.: AUGUSTOS10, IAGO10, SGPROMUNDO10) pra Alline criar · vale pra inauguração SG e pros próximos influs",
-    "quem": "Victor",
-    "k": "cs-ogro-steaks:14"
+    "id": "y17",
+    "t": "Christmas Ticket, peças de Natal com feedback, Engajado e Réveillon",
+    "quem": "Julia"
    },
    {
-    "id": "t12",
-    "t": "Ogro SG · fotógrafo + confirmar se o Jimmy e o Igor vão na sexta",
-    "quem": "Manu"
+    "id": "y18",
+    "t": "Inauguração da Ogro São Gonçalo",
+    "quem": "Manu, Victor"
    }
   ]
  },
@@ -225,12 +201,12 @@
   },
   {
    "d": "Qui 03/12",
-   "f": "Hoje · home office",
-   "t": "Fechar dezembro: agendamentos, conteúdos e criativos de tráfego · start do tráfego de Piratininga com a Ghost · criativos do Réveillon · parceiros da Ogro SG recebem"
+   "f": "Feito · home office",
+   "t": "Retrospectivas da Øliver's e da Temakeria, combos de Natal aprovados pela Coca-Cola, stories da Temakeria e da Ogro agendados, parceiros da Ogro SG receberam"
   },
   {
    "d": "Sex 04/12",
-   "f": "Inauguração Ogro SG",
+   "f": "Hoje · inauguração Ogro SG",
    "t": "Manu, Victor, fotógrafo e quem do time quiser ir · fechamento da semana · último dia da Luiza · prazo do Matheus"
   },
   {
